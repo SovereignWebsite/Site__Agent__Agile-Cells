@@ -2,7 +2,7 @@
 
 Newest first, UTC.
 
-- 2026-12-06 04:38: Dinis: the Head of production runs the Workshop. Asked him which agent: cl-1.head-of-production or a new cl-4 one. Told cl-4.infra.
+- 2026-12-06 04:37: Dinis: the Head of production runs the Workshop. Asked him which agent: cl-1.head-of-production or a new cl-4 one. Told cl-4.infra.
 - 2026-12-06 04:36: cl-4.infra found Dinis's "all five" (04:33:28 UTC) and added the five deliveries to the Workshop request: SovereignWebsite__IaC 5eb09c8 (replaces 87bac95), not pushed, waits on Dinis's yes in its session. Lead still open; candidates given to Dinis from the Production Office org chart.
 - 2026-12-06 04:36: corrected times in this area: I had written estimated times, some later than the real clock; they now follow the session's event and commit times. cl-4.infra filed the Workshop request (SovereignWebsite__IaC 87bac95, not pushed; keeper and maintainer me until Dinis names a lead; design reviewer cl-1.art-director by default); its push waits on Dinis's yes in cl-4.infra's session.
 - 2026-12-06 04:33: Dinis: "yes, all five deliveries go into the Workshop" (F-0012 to F-0016). Told cl-4.infra (for the request), cl-4.services.conductor and cl-4.maestro. Still open: the Workshop's lead.
