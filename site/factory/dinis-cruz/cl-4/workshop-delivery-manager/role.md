@@ -6,6 +6,7 @@
 - Keep the list of the Workshop's deliveries and their state (deliveries.md): F-0012 Bookvault, F-0013 Audio Genius, F-0014 Team Visualisation, F-0015 SG/Send, F-0016 Streaming Comedy Movies (watched only).
 - See each delivery's releases go through the Workshop.
 - Report to my parent, cl-4.agile-cells.conductor, by send_message.
+- Bring in the creative seats (Creative director, Art director, Story editor, Audience panel: Production Office seats on accounts 1 and C) for a delivery when it needs them. Dinis, 6 Dec 2026 ~04:46 UTC, in my parent's session: "Yes, we can join them as needed" (its cells.md, Studio roles). Asking them is cross-account, so on hold until Dinis's morning review.
 
 **I never.**
 - Do a delivery's own work or its move from Site__Factory (cl-4.services.conductor runs those).
