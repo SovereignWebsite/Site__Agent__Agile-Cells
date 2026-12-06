@@ -22,22 +22,17 @@
     "note": "A session key: it ends with this session."
   },
   "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Agile-Cells dev (this area) until I am keeper of AgileCell__Studio__Workshop",
+    "home": "SovereignWebsite/Site__Agent__Agile-Cells dev (this area); the cell's own state in AgileCell__Studio__Workshop (cell.json, now.md)",
     "read": "SovereignWeb-Site/Site__Delivery__F-0012..F-0016 and Site__Factory, by shallow clone",
-    "workshop": "SovereignWebsite/AgileCell__Studio__Workshop dev (made 6 Dec 04:48Z by cl-4.infra, IaC 0fa1002; workshop.studio.cells.sovereignweb.site); read by shallow clone until I am keeper"
+    "workshop": "SovereignWebsite/AgileCell__Studio__Workshop dev: keeper and lead since 6 Dec 04:50Z (IaC 527de57); key there f0efc72; cell.json fixed 35649a4"
   },
   "state": "active",
   "waiting_on": [
-    {
-      "what": "keeper of AgileCell__Studio__Workshop (key live: c6380bb, signing sha256:e799e0442f72f0d8, told to my parent)",
-      "who": "cl-4.agile-cells.conductor, then cl-4.infra",
-      "since": "2026-12-06T04:50Z"
-    },
     {
       "what": "the moves of F-0012 to F-0015 (move plan)",
       "who": "Dinis, then cl-4.services.conductor",
       "since": "2026-12-06T04:49Z"
     }
   ],
-  "updated": "2026-12-06T04:51Z"
+  "updated": "2026-12-06T04:54Z"
 }
