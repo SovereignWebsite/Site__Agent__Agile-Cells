@@ -64,10 +64,10 @@ No tags or GitHub-style releases exist in any of the five repositories. F-0012 t
 - **Newsroom (checked 14:23Z):** newsroom.sgit.ai answers (newsroom.skit.ai does not resolve). Its front page links "Regulation is Europe's superpower, and now it can scale" (articles/regulation-is-europes-superpower.html) and "Classifying our own control incidents" (articles/classifying-our-own-control-incidents.html: OpenAI and MITRE's draft framework for AI control incidents), matching topics (2) and (3). The talk's source article, per Dinis (~14:22 UTC, verbatim, relayed by cl-4.services.conductor): "Yes it is newsroom.sgit.ai" and https://newsroom.sgit.ai/articles/governing-autonomous-agents.html.
 - **Open:** the repository, the topic (1) wording, Dinis's word to start the maker.
 
-## Composer promo (new, 6 Dec 15:03Z; F-number to come)
-- **Source:** cl-4.services.conductor gen 2 (session_015gaHdcGCRTfgHtEbsosheY), from Dinis in its session ~15:02 UTC (relayed, not yet filed).
-- **What (as relayed):** for a composer and arranger whose website we already made (public site repository AgentiCCells__Site__gabriel-dacruz): (a) a promo of him as composer and arranger, (b) a video clip of his work, from music and assets he has already published. After F-0021 today.
-- **Who:** the Workshop takes it; maker started by me only at Dinis's word. Named here only as the site's own public name shows; anything more waits on a consent record.
+## F-0022 Composer promo (new, 6 Dec 15:03Z)
+- **Source:** cl-4.services.conductor gen 2 (session_015gaHdcGCRTfgHtEbsosheY), from Dinis in its session ~15:02 UTC; filed as F-0022 in Site__Factory dev 3c54825 (board row composer-promo, owner AgileCell__Studio__Workshop).
+- **What (as relayed):** for a composer and arranger whose website we already made (an AgentiCCells site): (a) a promo of him as composer and arranger, (b) a video clip of his work, from music and assets he has already published. After F-0021 today.
+- **Who:** the Workshop takes it; maker started by me only at Dinis's word. Not named here until his consent is recorded (as in Site__Factory).
 - **Needs from Dinis:** a consent record from the composer (what may be used, where, credit); which published tracks and assets; length and format per part; channels; whether a voice is wanted; paid generation only on his yes.
 
 ## What the Workshop has to do next (proposals, not started)
