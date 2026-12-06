@@ -47,7 +47,7 @@ Stale or missing:
 - Kept: Dinis, ~03:55 UTC 6 Dec, relayed by cl-4.maestro: "because you're gonna have to do a lot of work on it". State: no work yet.
 
 ## Design agencies: AgileCell__CRM__Design-Agencies (child of the CRM cell)
-- Site: https://design-agencies.crm.cells.sovereignweb.site. Last commit 9c4574b, 6 Dec 03:48 UTC.
+- Site: https://design-agencies.crm.cells.sovereignweb.site. Last commit 26ddcf3, 6 Dec 12:32 UTC (setup.json: SG/Send vaults and lanes free for now).
 - cell.json: lead cl-4.crm.design-agencies@dinis; maintainer cl-4.crm.conductor@dinis; members none.
 - Keys: cl-4.crm.design-agencies, cl-4.crm.design-agencies.researcher, cl-4.crm.design-agencies.journalist, cl-3.crm.design-agencies. agents.json: researcher, journalist.
 
@@ -77,7 +77,7 @@ Stale or missing:
 - Workshop (execution, responsible for delivery): Delivery manager (lead): cl-4.workshop.delivery-manager@dinis, session_015gaHdctMJi14GBcRWvXznj, started 04:46 UTC 6 Dec by cl-4.agile-cells.conductor at Dinis's word ("you start the delivery manager, name is fine"); each new delivery gets new agents of its own; the deliveries' releases go through the Workshop.
 - Sixth piece (6 Dec, Dinis in cl-4.services.conductor's session; it gave ~14:25 UTC, later than its 14:18 message, so the time is unconfirmed): F-0021 Black Hat presentation animations, due 6 Dec; repository Site__Delivery__F-0021__Black-Hat-Presentation asked of cl-4.infra. Its maker to be started by the delivery manager at Dinis's word.
 - Seventh piece: a composer promo (two parts), relayed by cl-4.services.conductor gen 2 (session_015gaHdcGCRTfgHtEbsosheY); its maker, like F-0021's, waits on Dinis's word. F-0012 to F-0015 moved into their own repositories by 14:30 UTC 6 Dec.
-- Workshop members (6 Dec): cl-4.workshop.audio@dinis gen 1 (session_015gaHdd74Xuz5uZfynudYyD), started by the delivery manager at Dinis's word in its session (~04:55 UTC) for two F-0016 films (briefs: Workshop dev d65884e, productions/).
+- Workshop members (6 Dec): cl-4.workshop.audio@dinis gen 1 (session_015gaHdd74Xuz5uZfynudYyD; 🟡 at 15:50 UTC, a credential request waits for approval in its session; last commit 627addc, 05:26 UTC), started by the delivery manager at Dinis's word in its session (~04:55 UTC) for two F-0016 films (briefs: Workshop dev d65884e, productions/).
 - Creative director, Art director, Story editor, Audience panel: Production Office seats that join the Workshop for a delivery as needed (Dinis, 6 Dec ~04:46 UTC, in this session: "Yes, we can join them as needed").
 
 ## Not cells (account-wide agents, kept here for reference)
@@ -94,7 +94,7 @@ Stale or missing:
 | cl-4.agent-map.conductor (Agent Map; its cell repository not yet made) | session_015gaHdd1q1iJyWAU6nhF4zB |
 | cl-4.github (home Site__Agent__GitHub not yet made) | session_015gaHdbCzB5UAU7kbKd84p5 |
 | cl-4.abp | session_015gaHdauHJFrh5sNmknvUjw |
-| cl-4.agile-cells.conductor (this roster) | session_015gaHdc7tcCqhg5Szo6FmBp |
+| cl-4.agile-cells.conductor gen 2 (this roster; gen 1 session_015gaHdc7tcCqhg5Szo6FmBp being archived) | session_015gaHdcSXY2VMQow5dJ9Z7U |
 
 I read the first 100 sessions of list_sessions (newest first); older ones were not read.
 
