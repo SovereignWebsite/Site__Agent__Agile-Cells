@@ -72,7 +72,7 @@ Stale or missing:
 - Dinis Cruz, 6 Dec 2026 ~04:45 UTC, in this session: "New delivery, new agents for that. Yes, a new agent for delivery. Yeah, delivery manager. I think the [studio] manager should only exist on the production office. To do with more of studio stuff. And yes, all distribution, production office. The workshop is responsible for delivery." ("CD manager" in the transcript read as studio manager; to confirm.)
 - Studio conductor: coordinates the whole Studio, Dinis's front door.
 - Production Office (management): Head of production (lead), Studio manager (studio matters), Finance, Distribution (all of it).
-- Workshop (execution, responsible for delivery): Delivery manager (lead, a new account 4 agent); each new delivery gets new agents of its own; the deliveries' releases go through the Workshop.
+- Workshop (execution, responsible for delivery): Delivery manager (lead): cl-4.workshop.delivery-manager@dinis, session_015gaHdctMJi14GBcRWvXznj, started 04:46 UTC 6 Dec by cl-4.agile-cells.conductor at Dinis's word ("you start the delivery manager, name is fine"); each new delivery gets new agents of its own; the deliveries' releases go through the Workshop.
 - Not yet placed: Creative director, Art director, Story editor, Audience panel.
 
 ## Not cells (account-wide agents, kept here for reference)

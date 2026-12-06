@@ -34,5 +34,13 @@
       "since": "2026-12-06T04:32Z"
     }
   ],
-  "updated": "2026-12-06T04:36Z"
+  "updated": "2026-12-06T04:46Z",
+  "team": [
+    {
+      "agent": "cl-4.workshop.delivery-manager@dinis",
+      "session": "https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj",
+      "started": "2026-12-06T04:46Z",
+      "role": "Delivery manager, lead of the Studio Workshop"
+    }
+  ]
 }
