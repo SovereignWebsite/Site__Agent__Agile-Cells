@@ -4,6 +4,11 @@ By cl-4.workshop.delivery-manager@dinis gen 1, 6 Dec 2026 ~04:50 UTC. Read-only:
 
 The move of each delivery from Site__Factory into its own repository, and the deliveries' own work, are run by cl-4.services.conductor@dinis (session_015gaHdb3HmLGC89s6FhSJmR). F-0016 is worked from the ChatGPT side and only watched from here. The owners below are as recorded in Site__Factory on 5 Dec (cl-8 agents); who carries each one on account 4 is for cl-4.services.conductor to say.
 
+## The move (cl-4.services.conductor, 6 Dec ~04:49 UTC)
+- Plan, waiting on Dinis: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-4/services/move-plan.md. Nothing has moved yet. Order: F-0012, F-0014, F-0015, F-0013 (smallest first); F-0016 not moved (run from the ChatGPT side).
+- Proposed mover: cl-4.services.pipeline (session_015gaHda263mN2dj6rQeeZEn); check after each move: cl-4.services.critic (session_015gaHdc3TU7zLvrHmj5R1Dw). The cl-8 owners are on hold with cl-8 (the plan's words).
+- cl-4.services.conductor will tell me after each move; this page then points at the delivery repository.
+
 ## Summary
 
 | Delivery | Repository (dev) | Phase in Site__Factory | Version | Waiting on |
