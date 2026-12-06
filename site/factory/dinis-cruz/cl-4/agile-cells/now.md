@@ -2,7 +2,7 @@
 
 Newest first, UTC.
 
-- 2026-12-06 04:47: Dinis: the creative seats join the Workshop as needed ("Yes, we can join them as needed"). Studio roles now all placed (cells.md).
+- 2026-12-06 04:46: Dinis: the creative seats join the Workshop as needed ("Yes, we can join them as needed"). Studio roles now all placed (cells.md).
 - 2026-12-06 04:46: started cl-4.workshop.delivery-manager@dinis (gen 1, https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj) at Dinis's word here ("you start the delivery manager, name is fine"). I am its parent. First job read-only: deliveries.md for F-0012 to F-0016.
 - 2026-12-06 04:45: Studio roles agreed with Dinis (cells.md): Delivery manager is a new account 4 agent and leads the Workshop; studio manager and all distribution stay in the Production Office; each new delivery gets new agents. Open: who starts the delivery manager and its name; where the creative seats sit.
 - 2026-12-06 04:43: Dinis: the Head of production stays in the Production Office; a new seat, Delivery manager, runs the Workshop (it does the deliveries). cl-4.infra amended the request (IaC 0fa1002, unpushed; it holds the push until the roles are settled and Dinis says yes in its session). Open with Dinis: who holds Delivery manager; releases and distribution placement.

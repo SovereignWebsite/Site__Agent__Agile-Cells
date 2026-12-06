@@ -73,7 +73,7 @@ Stale or missing:
 - Studio conductor: coordinates the whole Studio, Dinis's front door.
 - Production Office (management): Head of production (lead), Studio manager (studio matters), Finance, Distribution (all of it).
 - Workshop (execution, responsible for delivery): Delivery manager (lead): cl-4.workshop.delivery-manager@dinis, session_015gaHdctMJi14GBcRWvXznj, started 04:46 UTC 6 Dec by cl-4.agile-cells.conductor at Dinis's word ("you start the delivery manager, name is fine"); each new delivery gets new agents of its own; the deliveries' releases go through the Workshop.
-- Creative director, Art director, Story editor, Audience panel: Production Office seats that join the Workshop for a delivery as needed (Dinis, 6 Dec ~04:47 UTC, in this session: "Yes, we can join them as needed").
+- Creative director, Art director, Story editor, Audience panel: Production Office seats that join the Workshop for a delivery as needed (Dinis, 6 Dec ~04:46 UTC, in this session: "Yes, we can join them as needed").
 
 ## Not cells (account-wide agents, kept here for reference)
 
