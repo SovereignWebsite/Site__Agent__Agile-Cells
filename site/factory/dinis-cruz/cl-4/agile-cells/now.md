@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-06 04:45: Studio roles agreed with Dinis (cells.md): Delivery manager is a new account 4 agent and leads the Workshop; studio manager and all distribution stay in the Production Office; each new delivery gets new agents. Open: who starts the delivery manager and its name; where the creative seats sit.
 - 2026-12-06 04:43: Dinis: the Head of production stays in the Production Office; a new seat, Delivery manager, runs the Workshop (it does the deliveries). cl-4.infra amended the request (IaC 0fa1002, unpushed; it holds the push until the roles are settled and Dinis says yes in its session). Open with Dinis: who holds Delivery manager; releases and distribution placement.
 - 2026-12-06 04:40: Dinis said "Yes create the repository" here (04:40:05 UTC); cl-4.infra read it at source but its push of 4a18c98 was refused again by its own permission check. It needs his yes in cl-4.infra's session.
 - 2026-12-06 04:37: Dinis: the Head of production runs the Workshop. Asked him which agent: cl-1.head-of-production or a new cl-4 one. cl-4.infra noted the seat as lead in the request (IaC 4a18c98, replaces 5eb09c8; keeper me until the holder is named).

@@ -68,6 +68,13 @@ Stale or missing:
 - The Studio's execution cell, next to AgileCell__Studio__Production-Office (the management). Holds deliveries as pieces of the puzzle; their releases go through it. Pieces, all five deliveries (Dinis, ~04:33 UTC 6 Dec, in this session: "yes, all five deliveries go into the Workshop"): SovereignWeb-Site/Site__Delivery__F-0012__Bookvault, F-0013__Audio-Genius, F-0014__Team-Visualisation, F-0015__SG-Send, F-0016__Streaming-Comedy-Movies (F-0016 worked from the ChatGPT side: Codex Agent, ChatGPT, Dot, Work Agent). Each delivery's own work stays with cl-4.services.conductor; its releases go through the Workshop.
 - Maintainer: cl-4.agile-cells.conductor. Lead: a new seat, **Delivery manager**, responsible for the Workshop's deliveries (Dinis Cruz, 6 Dec 2026 ~04:43 UTC, in this session: "the head of production makes sense to be inside the production office. So why don't we create a role called delivery manager? And that's the one responsible for delivering the workshop. Because fundamentally, the workshop is doing the deliveries, right?"). The Head of production stays in the Production Office. Who holds the Delivery manager seat is open with Dinis; until then the IaC request names me as keeper.
 
+### Studio roles (agreed with Dinis, 6 Dec 2026)
+- Dinis Cruz, 6 Dec 2026 ~04:45 UTC, in this session: "New delivery, new agents for that. Yes, a new agent for delivery. Yeah, delivery manager. I think the [studio] manager should only exist on the production office. To do with more of studio stuff. And yes, all distribution, production office. The workshop is responsible for delivery." ("CD manager" in the transcript read as studio manager; to confirm.)
+- Studio conductor: coordinates the whole Studio, Dinis's front door.
+- Production Office (management): Head of production (lead), Studio manager (studio matters), Finance, Distribution (all of it).
+- Workshop (execution, responsible for delivery): Delivery manager (lead, a new account 4 agent); each new delivery gets new agents of its own; the deliveries' releases go through the Workshop.
+- Not yet placed: Creative director, Art director, Story editor, Audience panel.
+
 ## Not cells (account-wide agents, kept here for reference)
 
 | Agent | Session |
