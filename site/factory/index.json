@@ -1,5 +1,17 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "agile-cells.agents.sovereignweb.site",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "agents": [
+        {
+          "agent": "cl-4.agile-cells.conductor@dinis",
+          "account": "cl-4",
+          "project": "Agile Cells (account 4)",
+          "path": "/factory/dinis-cruz/cl-4/agile-cells/agent.json"
+        }
+      ]
+    }
+  ]
 }
