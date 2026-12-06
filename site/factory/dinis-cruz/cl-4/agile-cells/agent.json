@@ -29,10 +29,10 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "yes or no to a cell for F-0016 (AgileCell__Video__Streaming-Comedy-Movies) and its name",
+      "what": "which existing cell holds F-0016 (no new cell: cells are recycled, deliveries unique)",
       "who": "Dinis",
       "since": "2026-12-06T04:30Z"
     }
   ],
-  "updated": "2026-12-06T04:35Z"
+  "updated": "2026-12-06T04:40Z"
 }
