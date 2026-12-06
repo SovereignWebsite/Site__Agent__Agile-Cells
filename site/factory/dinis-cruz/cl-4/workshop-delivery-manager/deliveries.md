@@ -16,7 +16,7 @@ The move of each delivery from Site__Factory into its own repository, and the de
 | F-0012 Bookvault | moved in, a0da4ea; later 26046ba, 6a6b7c4 (6 Dec) | 3 Make | v1 | Dinis |
 | F-0013 Audio Genius | initial commit only, 670e99b | 5 Package | v2 | Dinis |
 | F-0014 Team Visualisation | moved in, 9f7f30c (6 Dec) | 4 Check, passed | v1 | Dinis |
-| F-0015 SG/Send | initial commit only, 9cb4f8a | 5 Package | v1 | the repository and the build; Dinis |
+| F-0015 SG/Send | moved in, 774a9df (6 Dec) | 5 Package | v1 | the repository and the build; Dinis |
 | F-0016 Streaming Comedy Movies | 4 commits, 39fe3b4, release v0.2.4 | 1 Asked | v0.2.4 (its own sequence) | the ChatGPT side; Dinis |
 
 No tags or GitHub-style releases exist in any of the five repositories. F-0012 to F-0015 each say "Awaiting content." (initial commit by agenticcells-site-factory[bot], 6 Dec 03:41Z; main and dev at the same commit).
@@ -44,7 +44,7 @@ No tags or GitHub-style releases exist in any of the five repositories. F-0012 t
 
 ## F-0015 SG/Send
 - **What:** SG/Send as it is today: a sourced capture of its features and what can be bought now, three real flows recorded with test material, a 65-second captioned demo made in code, and the making-of.
-- **Repository:** SovereignWeb-Site/Site__Delivery__F-0015__SG-Send, dev 9cb4f8a "Initial commit" (6 Dec 03:41Z). No content yet.
+- **Repository:** SovereignWeb-Site/Site__Delivery__F-0015__SG-Send, dev 774a9df: copied unchanged from Site__Factory a252b29 (move 3, cl-4.services.pipeline, told me 14:28Z). Site__Factory keeps request.json and status.json as the board's pointer. Pages off.
 - **Latest work (Site__Factory):** passed Check (critic gen 2) at e99faf5, 5 Dec 12:12Z; phase 5 Package, v1. Last touched by 752d398 (cl-4.services.pipeline, 6 Dec 03:49Z, repository names).
 - **Who (recorded):** cl-8.services.sgsend@dinis gen 1 (session_015gaHdeJi3tqqGV7rbTKotz).
 - **Open:** the build from e99faf5 into its repository with media to the vault (the repository now exists); Dinis: footer company and terms/privacy, security statements under review, git history, the price in the video.
