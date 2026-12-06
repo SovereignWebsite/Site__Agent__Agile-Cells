@@ -57,11 +57,12 @@ No tags or GitHub-style releases exist in any of the five repositories. F-0012 t
 - **Open:** Site__Factory has it at phase 1 Asked, v1, sign-off awaiting Dinis. Watch only from here.
 
 ## F-0021 Black Hat presentation animations (new, 6 Dec 14:19Z)
-- **Source:** relayed by my parent, cl-4.agile-cells.conductor (14:19Z), from cl-4.services.conductor; Dinis in that session ~14:25 UTC (as relayed): "we should already have an agile cell to do this as part of the factory, where we just assign a delivery to it". Not yet in Site__Factory requests/ on dev at ab14119 (checked 14:20Z); repository Site__Delivery__F-0021__Black-Hat-Presentation asked of cl-4.infra, not yet seen.
+- **Source:** relayed by my parent, cl-4.agile-cells.conductor (14:19Z), from cl-4.services.conductor; Dinis in that session ~14:25 UTC (as relayed): "we should already have an agile cell to do this as part of the factory, where we just assign a delivery to it". Filed in Site__Factory dev 1489103 (requests/F-0021/: request.json with Dinis's words, scope.md, status.json; phase 1 Asked, owner AgileCell__Studio__Workshop). Repository Site__Delivery__F-0021__Black-Hat-Presentation waits on Dinis's yes in cl-4.infra's session.
 - **What (as relayed):** slides with three 30-second to 1-minute animated clips introducing three talk topics, each with a newsroom article (domain unconfirmed; likely newsroom.sgit.ai). Topics: (1) "the stuff I'm doing" (wording open), (2) "EU regulated superpower", (3) "the move from OpenAI to reclassify incidents". Due today.
 - **Rules:** a co-presenter is never named; quote and Dinis's yes before any paid run; nothing public before his review of the exact version.
 - **Who:** the Workshop owns it; its maker is started by me only at Dinis's word (in my session, or quoted with event time from cl-4.services.conductor's).
-- **Open:** the request files, the repository, the topic (1) wording, the newsroom domain, Dinis's word to start the maker.
+- **Newsroom (checked 14:23Z):** newsroom.sgit.ai answers (newsroom.skit.ai does not resolve). Its front page links "Regulation is Europe's superpower, and now it can scale" (articles/regulation-is-europes-superpower.html) and "Classifying our own control incidents" (articles/classifying-our-own-control-incidents.html: OpenAI and MITRE's draft framework for AI control incidents), matching topics (2) and (3). The Black Hat talk article itself was not found among the front page links.
+- **Open:** the repository, the topic (1) wording, the talk article's address, Dinis's word to start the maker.
 
 ## What the Workshop has to do next (proposals, not started)
 1. Keep this page current from each repository's dev head; add a release line when each delivery cuts one.
