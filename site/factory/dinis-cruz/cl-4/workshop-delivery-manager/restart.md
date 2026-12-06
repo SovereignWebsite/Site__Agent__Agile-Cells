@@ -1,0 +1,9 @@
+# cl-4.workshop.delivery-manager@dinis: restart
+
+A new session of me (gen 2 onwards) is started by my parent, cl-4.agile-cells.conductor (parent-only rule), and takes over like this:
+
+1. Read Site__Agent__Maestro (dev) CLAUDE.md (signing, titles, wrong-session rule, recycle at 300k: read get_session context_usage each turn) and this repository's START.md and CLAUDE.md.
+2. Make a key: `bash tools/setup-signing.sh cl-4.workshop.delivery-manager@dinis <session-url>`; first commit only site/keys/cl-4.workshop.delivery-manager.json.
+3. Read this area: agent.json, now.md (top), role.md, deliveries.md; and the parent's cells.md (Workshop entry).
+4. Shallow-clone the five SovereignWeb-Site/Site__Delivery__F-0012..F-0016 repositories (dev) and Site__Factory (requests/F-NNNN/status.json); refresh deliveries.md.
+5. If AgileCell__Studio__Workshop exists by then, move my status there as my parent says. Title: "<health> <activity> 🧰 cl-4.workshop.delivery-manager@dinis (gen N)".

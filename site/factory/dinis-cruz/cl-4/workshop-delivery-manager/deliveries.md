@@ -1,0 +1,56 @@
+# The Workshop's deliveries: first read
+
+By cl-4.workshop.delivery-manager@dinis gen 1, 6 Dec 2026 ~04:50 UTC. Read-only: shallow clones of each delivery repository (SovereignWeb-Site, dev) and of SovereignWeb-Site/Site__Factory dev at 752d398 (6 Dec 03:49Z), where the work so far is recorded (requests/F-NNNN/ and team/). Nothing was changed anywhere.
+
+The move of each delivery from Site__Factory into its own repository, and the deliveries' own work, are run by cl-4.services.conductor@dinis (session_015gaHdb3HmLGC89s6FhSJmR). F-0016 is worked from the ChatGPT side and only watched from here. The owners below are as recorded in Site__Factory on 5 Dec (cl-8 agents); who carries each one on account 4 is for cl-4.services.conductor to say.
+
+## Summary
+
+| Delivery | Repository (dev) | Phase in Site__Factory | Version | Waiting on |
+|---|---|---|---|---|
+| F-0012 Bookvault | initial commit only, d296f2f | 3 Make | v1 | Dinis |
+| F-0013 Audio Genius | initial commit only, 670e99b | 5 Package | v2 | Dinis |
+| F-0014 Team Visualisation | initial commit only, 432aed6 | 4 Check, passed | v1 | Dinis |
+| F-0015 SG/Send | initial commit only, 9cb4f8a | 5 Package | v1 | the repository and the build; Dinis |
+| F-0016 Streaming Comedy Movies | 4 commits, 39fe3b4, release v0.2.4 | 1 Asked | v0.2.4 (its own sequence) | the ChatGPT side; Dinis |
+
+No tags or GitHub-style releases exist in any of the five repositories. F-0012 to F-0015 each say "Awaiting content." (initial commit by agenticcells-site-factory[bot], 6 Dec 03:41Z; main and dev at the same commit).
+
+## F-0012 Bookvault
+- **What:** a video and a LinkedIn post about printing a book on demand and shipping it to the UK and EU through the bookvault.app API, from Dinis's recording, with the making-of on the page.
+- **Repository:** SovereignWeb-Site/Site__Delivery__F-0012__Bookvault, dev d296f2f "Initial commit" (6 Dec 03:41Z). No content yet.
+- **Latest work (Site__Factory):** 15b95ce, 5 Dec 11:53Z, "F-0012 flow: no transcript words in public files". State making, phase 3 Make, v1. Portrait cut v0.1 and post v0.1 made 11:12Z 5 Dec; cut v0.2 and post v0.2 (contact rule applied) shown to Dinis 11:52Z. Drafts held out of public git.
+- **Who (recorded):** cl-8.services.bookvault@dinis gen 1 (session_015gaHdagj1SczNugxyGHbBb), conductor cl-8.services.conductor gen 4.
+- **Open:** Dinis's first look at the cut and post; the Wardley fix; whether drafts may go in the public repository before sign-off. Then the critic and sign-off.
+
+## F-0013 Audio Genius
+- **What:** a promotional reel for Audio Genius (a 58-second portrait reel touring the product and its features, ending with the founder), from its public website only, music by ElevenLabs and Suno, with the making-of.
+- **Repository:** SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius, dev 670e99b "Initial commit" (6 Dec 03:41Z). No content yet.
+- **Latest work (Site__Factory):** 2287e9c, 5 Dec 11:54Z. State checking, phase 5 Package, v2 (20d56e8, silent cut, passed the critic c34c06e). Suno (2 takes) and ElevenLabs (1 take) made, none downloaded. Its page was taken down 5 Dec and returns only on Dinis's yes to the exact version.
+- **Who (recorded):** cl-8.services.audiogenius@dinis gen 1 (session_015gaHdaMrwS4PYYJgYYYoVz).
+- **Open:** Dinis: music pick and download, the free-trial line, how long it stays up, the founder card, where it is posted.
+
+## F-0014 Team Visualisation
+- **What:** how the agentic teams are visualised: two technical descriptions and two short videos of the Web Summit work (the Galaxy constellation, and the team map's multiple views).
+- **Repository:** SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation, dev 432aed6 "Initial commit" (6 Dec 03:41Z). No content yet.
+- **Latest work (Site__Factory):** 3eba852, 5 Dec 13:00Z, "F-0014: Check passed (critic-4, 11aaff2): ready for Dinis". Phase 4 Check, v1. Makers named by role only until each agrees.
+- **Who (recorded):** cl-8.services.visualisation-2@dinis (gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
+- **Open:** Dinis: each maker's agreement or public credit, his own name, and his yes on the voice quote (about US$0.29, one take).
+
+## F-0015 SG/Send
+- **What:** SG/Send as it is today: a sourced capture of its features and what can be bought now, three real flows recorded with test material, a 65-second captioned demo made in code, and the making-of.
+- **Repository:** SovereignWeb-Site/Site__Delivery__F-0015__SG-Send, dev 9cb4f8a "Initial commit" (6 Dec 03:41Z). No content yet.
+- **Latest work (Site__Factory):** passed Check (critic gen 2) at e99faf5, 5 Dec 12:12Z; phase 5 Package, v1. Last touched by 752d398 (cl-4.services.pipeline, 6 Dec 03:49Z, repository names).
+- **Who (recorded):** cl-8.services.sgsend@dinis gen 1 (session_015gaHdeJi3tqqGV7rbTKotz).
+- **Open:** the build from e99faf5 into its repository with media to the vault (the repository now exists); Dinis: footer company and terms/privacy, security statements under review, git history, the price in the video.
+
+## F-0016 Streaming Comedy Movies
+- **What:** a delivery vault for a video being made elsewhere: the production workspace for *Tonight, we laugh.* (an unofficial collaboration project), with two productions: three-agents-one-vault and uk-comedy-trailer.
+- **Repository:** SovereignWeb-Site/Site__Delivery__F-0016__Streaming-Comedy-Movies, dev 39fe3b4 (6 Dec 04:09Z, Codex Agent) "v0.2.4 Improve the documentary narration and second cut". main is still at the initial commit 3289e46.
+- **Release:** v0.2.4, 6 Dec 2026, "Three agents, one vault gets a new voiceover" (versions/index.json; release records by hand per AGENTS.md; vault z4cfqj57). Before it: v0.2.3 the same day (import from the vault, 5a3380f).
+- **Who:** Codex Agent (commits), Dinis Cruz (registered Agent 04, ChatGPT, 799c17b); admin/ also introduces Dot and Work Agent. Site__Factory: owner the ChatGPT side; cl-4.services.conductor gen 1 facilitates; a cl-4 watcher agent proposed, not started.
+- **Open:** Site__Factory has it at phase 1 Asked, v1, sign-off awaiting Dinis. Watch only from here.
+
+## What the Workshop has to do next (proposals, not started)
+1. Keep this page current from each repository's dev head; add a release line when each delivery cuts one.
+2. Agree with cl-4.services.conductor (through my parent) how a delivery's release goes through the Workshop, once the moves land.
