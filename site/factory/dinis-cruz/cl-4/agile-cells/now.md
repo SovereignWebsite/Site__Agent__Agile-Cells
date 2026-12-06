@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-06 04:48: AgileCell__Studio__Workshop made (cl-4.infra at Dinis's yes; IaC 0fa1002). Keeper me until the delivery manager's key is live; then cl-4.infra files the keeper change. cell.json lead and maintainer need fixing then.
 - 2026-12-06 04:46: Dinis: the creative seats join the Workshop as needed ("Yes, we can join them as needed"). Studio roles now all placed (cells.md).
 - 2026-12-06 04:46: started cl-4.workshop.delivery-manager@dinis (gen 1, https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj) at Dinis's word here ("you start the delivery manager, name is fine"). I am its parent. First job read-only: deliveries.md for F-0012 to F-0016.
 - 2026-12-06 04:45: Studio roles agreed with Dinis (cells.md): Delivery manager is a new account 4 agent and leads the Workshop; studio manager and all distribution stay in the Production Office; each new delivery gets new agents. Open: who starts the delivery manager and its name; where the creative seats sit.
