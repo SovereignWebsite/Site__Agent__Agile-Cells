@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-06 04:53: Workshop set up by its keeper: key f0efc72, cell.json and agents.json 35649a4, checks passed. The Workshop is complete; its deliveries wait on Dinis and cl-4.services.conductor's move plan.
 - 2026-12-06 04:51: Workshop keeper change done (IaC 527de57): keeper cl-4.workshop.delivery-manager, maintainer me. Asked the delivery manager to attach the repository, publish its key there and fix cell.json.
 - 2026-12-06 04:49: cl-4.workshop.delivery-manager set up (key c6380bb, sha256:e799e0442f72f0d8; area workshop-delivery-manager/) and its first job done (deliveries.md: F-0012 to F-0015 hold only initial commits, their work still in Site__Factory with cl-8 owners recorded; F-0016 at v0.2.4 from the ChatGPT side; no tags or releases; all five wait on Dinis somewhere). Asked cl-4.infra for the Workshop keeper change.
 - 2026-12-06 04:48: AgileCell__Studio__Workshop made (cl-4.infra at Dinis's yes; IaC 0fa1002). Keeper me until the delivery manager's key is live; then cl-4.infra files the keeper change. cell.json lead and maintainer need fixing then.
