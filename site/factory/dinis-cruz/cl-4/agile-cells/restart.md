@@ -7,3 +7,9 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 3. Read this area (Site__Agent__Agile-Cells site/factory/dinis-cruz/cl-4/agile-cells/): agent.json, now.md (top), role.md, cells.md.
 4. Shallow-clone each cell repository listed in cells.md (dev) and read cell.json, now.md, site/keys/, site/data/agents.json; list_sessions (mine, limit 100) for session state.
 5. Refresh cells.md, send cl-4.maestro what changed. Title: "<health> <activity> 🧬 cl-4.agile-cells.conductor@dinis (gen N)".
+
+## Hand-over state (gen 1, 6 Dec 2026 04:50 UTC, context 310k of the 375k recycle point)
+- My team: cl-4.workshop.delivery-manager@dinis (session_015gaHdctMJi14GBcRWvXznj), lead of AgileCell__Studio__Workshop; I am its parent. Its first job (deliveries.md) is done; it is idle.
+- Open: the Workshop keeper change (delivery manager as keeper and lead, me as maintainer, cell.json fix), asked of cl-4.infra 04:49 UTC.
+- Report to cl-4.maestro gen 4 (session_015gaHddmZJMh6NdK9CnGiTe). Cross-account asks (cl-3, accounts 1 and C) on hold until Dinis's morning review.
+- Rules from Dinis kept in role.md (cells reused, deliveries unique) and cells.md (Studio roles).
