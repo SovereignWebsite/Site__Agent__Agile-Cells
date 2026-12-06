@@ -29,10 +29,10 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "which existing cell holds F-0016 (no new cell: cells are recycled, deliveries unique)",
-      "who": "Dinis",
-      "since": "2026-12-06T04:30Z"
+      "what": "AgileCell__Studio__Workshop: IaC request, then Dinis's yes in cl-4.infra's session; the cell's lead",
+      "who": "cl-4.infra, then Dinis",
+      "since": "2026-12-06T04:50Z"
     }
   ],
-  "updated": "2026-12-06T04:40Z"
+  "updated": "2026-12-06T04:50Z"
 }

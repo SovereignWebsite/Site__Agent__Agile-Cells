@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-06 04:50: Dinis chose the execution cell: AgileCell__Studio__Workshop (the Studio: Production Office manages, the Workshop works; deliveries are pieces inside it and their releases go through it). Asked cl-4.infra to file the IaC request; its push needs Dinis's yes in cl-4.infra's session. Lead to be named by Dinis.
 - 2026-12-06 04:45: Dinis added: a cell holds pieces of the puzzle (deliveries) and their releases go through the cell (role.md). Open with him: which cell holds F-0016 (and the other Site__Delivery__F-00NN repositories).
 - 2026-12-06 04:40: Dinis: cells are recycled, deliveries are unique (in role.md). The F-0016 cell proposal (AgileCell__Video__Streaming-Comedy-Movies) is withdrawn; F-0016 goes to an existing cell. None of account 4's three cells is a video cell; the standing studio cell (AgileCell__Studio__Production-Office, lead cl-1.head-of-production) is on another account, so which cell holds it waits on Dinis (cross-account asks on hold until his morning review).
 - 2026-12-06 04:35: home made: SovereignWebsite/Site__Agent__Agile-Cells (cl-4.infra at Dinis's yes; IaC 311d832, Org apply 47608162809, DNS apply 47608162796), agile-cells.agents.sovereignweb.site. Attached with push, key published (c45064c), area and roster moved here from Site__Agent__Conductor (that area is now a pointer). Open: Dinis's yes on an F-0016 cell.

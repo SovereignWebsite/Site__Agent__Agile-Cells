@@ -63,6 +63,11 @@ Stale or missing:
 - cell.json members empty; agents.json lacks the lead and the cl-3 counterpart.
 - Settled: the exposed read key recorded in 9c4574b was rotated by the cell (vault tcxs5tse deleted, replaced by 3hmmqijh, docs/lane-mvp.md b196a79) and cl-4.security told (cl-4.maestro, 6 Dec).
 
+## Studio Workshop: AgileCell__Studio__Workshop (requested, not yet made)
+- Dinis Cruz, 6 Dec 2026 ~04:50 UTC, in this session: "I actually think Studio Workshop is the best one ... in the studio we have the production office, which is the management, and then this is the workshop, where basically, things are being worked on."
+- The Studio's execution cell, next to AgileCell__Studio__Production-Office (the management). Holds deliveries as pieces of the puzzle; their releases go through it. First piece: SovereignWeb-Site/Site__Delivery__F-0016__Streaming-Comedy-Movies (worked from the ChatGPT side: Codex Agent, ChatGPT, Dot, Work Agent). Whether F-0012 to F-0015 join it: open with Dinis.
+- Maintainer: cl-4.agile-cells.conductor (proposed). Lead: to be named by Dinis.
+
 ## Not cells (account-wide agents, kept here for reference)
 
 | Agent | Session |
