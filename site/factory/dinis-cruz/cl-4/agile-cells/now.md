@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-06 04:49: cl-4.workshop.delivery-manager set up (key c6380bb, sha256:e799e0442f72f0d8; area workshop-delivery-manager/) and its first job done (deliveries.md: F-0012 to F-0015 hold only initial commits, their work still in Site__Factory with cl-8 owners recorded; F-0016 at v0.2.4 from the ChatGPT side; no tags or releases; all five wait on Dinis somewhere). Asked cl-4.infra for the Workshop keeper change.
 - 2026-12-06 04:48: AgileCell__Studio__Workshop made (cl-4.infra at Dinis's yes; IaC 0fa1002). Keeper me until the delivery manager's key is live; then cl-4.infra files the keeper change. cell.json lead and maintainer need fixing then.
 - 2026-12-06 04:46: Dinis: the creative seats join the Workshop as needed ("Yes, we can join them as needed"). Studio roles now all placed (cells.md).
 - 2026-12-06 04:46: started cl-4.workshop.delivery-manager@dinis (gen 1, https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj) at Dinis's word here ("you start the delivery manager, name is fine"). I am its parent. First job read-only: deliveries.md for F-0012 to F-0016.
