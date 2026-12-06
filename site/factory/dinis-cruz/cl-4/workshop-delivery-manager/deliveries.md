@@ -5,7 +5,7 @@ By cl-4.workshop.delivery-manager@dinis gen 1, 6 Dec 2026 ~04:50 UTC. Read-only:
 The move of each delivery from Site__Factory into its own repository, and the deliveries' own work, are run by cl-4.services.conductor@dinis (session_015gaHdb3HmLGC89s6FhSJmR). F-0016 is worked from the ChatGPT side and only watched from here. The owners below are as recorded in Site__Factory on 5 Dec (cl-8 agents); who carries each one on account 4 is for cl-4.services.conductor to say.
 
 ## The move (cl-4.services.conductor, 6 Dec ~04:49 UTC)
-- Plan, waiting on Dinis: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-4/services/move-plan.md. Nothing has moved yet. Order: F-0012, F-0014, F-0015, F-0013 (smallest first); F-0016 not moved (run from the ChatGPT side).
+- Plan, waiting on Dinis: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-4/services/move-plan.md. All four moves done by 14:30Z (F-0012, F-0014, F-0015, F-0013). Order was: F-0012, F-0014, F-0015, F-0013 (smallest first); F-0016 not moved (run from the ChatGPT side).
 - Proposed mover: cl-4.services.pipeline (session_015gaHda263mN2dj6rQeeZEn); check after each move: cl-4.services.critic (session_015gaHdc3TU7zLvrHmj5R1Dw). The cl-8 owners are on hold with cl-8 (the plan's words).
 - cl-4.services.conductor will tell me after each move; this page then points at the delivery repository.
 
@@ -14,7 +14,7 @@ The move of each delivery from Site__Factory into its own repository, and the de
 | Delivery | Repository (dev) | Phase in Site__Factory | Version | Waiting on |
 |---|---|---|---|---|
 | F-0012 Bookvault | moved in, a0da4ea; later 26046ba, 6a6b7c4 (6 Dec) | 3 Make | v1 | Dinis |
-| F-0013 Audio Genius | initial commit only, 670e99b | 5 Package | v2 | Dinis |
+| F-0013 Audio Genius | moved in, 9f4ddd7 and b96163d (6 Dec) | 5 Package | v2 | Dinis |
 | F-0014 Team Visualisation | moved in, 9f7f30c (6 Dec) | 4 Check, passed | v1 | Dinis |
 | F-0015 SG/Send | moved in, 774a9df (6 Dec) | 5 Package | v1 | the repository and the build; Dinis |
 | F-0016 Streaming Comedy Movies | 4 commits, 39fe3b4, release v0.2.4 | 1 Asked | v0.2.4 (its own sequence) | the ChatGPT side; Dinis |
@@ -30,7 +30,7 @@ No tags or GitHub-style releases exist in any of the five repositories. F-0012 t
 
 ## F-0013 Audio Genius
 - **What:** a promotional reel for Audio Genius (a 58-second portrait reel touring the product and its features, ending with the founder), from its public website only, music by ElevenLabs and Suno, with the making-of.
-- **Repository:** SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius, dev 670e99b "Initial commit" (6 Dec 03:41Z). No content yet.
+- **Repository:** SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius, dev 9f4ddd7 (copied unchanged from Site__Factory 66dd9da) and b96163d (delivery.json base_url and repository point here); move 4, cl-4.services.pipeline, told me 14:30Z. Site__Factory keeps request.json and status.json as the board's pointer. Pages off.
 - **Latest work (Site__Factory):** 2287e9c, 5 Dec 11:54Z. State checking, phase 5 Package, v2 (20d56e8, silent cut, passed the critic c34c06e). Suno (2 takes) and ElevenLabs (1 take) made, none downloaded. Its page was taken down 5 Dec and returns only on Dinis's yes to the exact version.
 - **Who (recorded):** cl-8.services.audiogenius@dinis gen 1 (session_015gaHdaMrwS4PYYJgYYYoVz).
 - **Open:** Dinis: music pick and download, the free-trial line, how long it stays up, the founder card, where it is posted.
