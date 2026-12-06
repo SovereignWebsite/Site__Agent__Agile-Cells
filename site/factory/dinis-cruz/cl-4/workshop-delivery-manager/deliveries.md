@@ -70,6 +70,11 @@ No tags or GitHub-style releases exist in any of the five repositories. F-0012 t
 - **Who:** the Workshop takes it; maker started by me only at Dinis's word. Not named here until his consent is recorded (as in Site__Factory).
 - **Needs from Dinis:** a consent record from the composer (what may be used, where, credit); which published tracks and assets; length and format per part; channels; whether a voice is wanted; paid generation only on his yes.
 
+## Rocks Lane padel ad (new, 6 Dec 17:57Z; likely F-0023)
+- **Source:** cl-4.services.conductor gen 2, from Dinis in its session ~17:50 UTC (verbatim there): a public ad for a MATCHi TV streaming service available at Rocks Lane, with recent and future matches, plus research on data feeds from the padel association (tournaments, player rankings), done in the cell that works on the delivery. Posting via Buffer. After F-0021.
+- **Who:** the Workshop takes it unless cl-4.agile-cells.conductor places it in a padel cell; maker started only at Dinis's word.
+- **Needs from Dinis:** which padel association; permission from the club and the streaming service for a public ad; players are private people (consent, or no names); length and channels.
+
 ## What the Workshop has to do next (proposals, not started)
 1. Keep this page current from each repository's dev head; add a release line when each delivery cuts one.
 2. Agree with cl-4.services.conductor (through my parent) how a delivery's release goes through the Workshop, once the moves land.
