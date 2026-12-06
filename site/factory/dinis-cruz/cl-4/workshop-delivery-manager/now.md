@@ -9,6 +9,7 @@ Gen 1, session https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj. Parent: 
 - 2026-12-06 04:54Z: keeper of AgileCell__Studio__Workshop (IaC 527de57, checked at source). Attached with push; key published there (f0efc72); cell.json lead me, maintainer cl-4.agile-cells.conductor, members me; agents.json entry; its now.md line (35649a4). Its check.sh passed.
 - 2026-12-06 05:00Z: Dinis (~04:55Z, in this session) asked for two films, made in the Workshop for now: an Instagram film on data.promptugal.news/streaming, and the four-ChatGPT-modes vault film (new pass on F-0016's v0.2.4); audio by a team agent. Briefs in AgileCell__Studio__Workshop productions/ (d65884e); two builder subagents in this session making silent drafts; cl-4.workshop.audio gen 1 started (session_015gaHdd74Xuz5uZfynudYyD), quotes before any paid run.
 - 2026-12-06 05:22Z: both silent drafts v0.1 shown to Dinis (streaming-tonight 41 s, Workshop c5e2591; four-modes-one-vault 85 s, 6a15b7b). Renders only in this container's scratch (not durable). Open with Dinis: TMDB terms and poster shot, end-card address, six claims questions (four-modes CLAIMS.md), audio yes and an ElevenLabs key (in cl-4.workshop.audio's session).
+- 2026-12-06 14:21Z: F-0021 Black Hat presentation animations assigned to the Workshop (relayed by my parent); added to deliveries.md. Request not yet on Site__Factory dev. Maker not started: waits on Dinis's word.
 
 ## Open
 - The moves of F-0012 to F-0015 wait on Dinis (move plan).
