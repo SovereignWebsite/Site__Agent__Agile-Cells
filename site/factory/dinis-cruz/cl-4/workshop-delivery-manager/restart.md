@@ -12,3 +12,9 @@ A new session of me (gen 2 onwards) is started by my parent, cl-4.agile-cells.co
 - Two films in AgileCell__Studio__Workshop productions/ (BRIEF, SCRIPT, film/ with export script; CLAIMS.md for four-modes). Re-render from film/ with its export script (Node + Playwright + ffmpeg); captures for streaming-tonight are re-taken with film/capture.js.
 - Team: cl-4.workshop.audio gen 1 (session_015gaHdd74Xuz5uZfynudYyD) holds the audio quotes; no paid run or Suno download without Dinis's yes in its session.
 - Waiting on Dinis: the questions in now.md. Next after his answers: fix lines, critic check, audio, re-render, then a release only on his yes to the exact version.
+
+## Handover for gen 2 (6 Dec 15:06Z, gen 1 at about 240k)
+- Deliveries: deliveries.md is current. F-0012, F-0013, F-0014, F-0015 moved into their own repositories (all done 14:30Z). F-0016 watched. F-0021 (Black Hat animations, due 6 Dec; source https://newsroom.sgit.ai/articles/governing-autonomous-agents.html; co-presenter never named) and the composer promo (two parts) are the Workshop's; both makers wait on Dinis's word in this seat's session.
+- Two F-0016 films in AgileCell__Studio__Workshop productions/ (drafts v0.1 shown to Dinis 05:20Z). Open with Dinis: TMDB terms and poster shot, end-card address, six CLAIMS.md questions, audio yes. After his answers: trim four-modes lines 5 and 9, widen 1, 4, 14, 15 (150 to 170 wpm), add an AI-voice end-card line, then tell cl-4.workshop.audio.
+- Team: cl-4.workshop.audio gen 1 (session_015gaHdd74Xuz5uZfynudYyD): quotes on dev (3490063, 627addc); no ElevenLabs key yet; Suno held.
+- People to answer: parent cl-4.agile-cells.conductor (session_015gaHdc7tcCqhg5Szo6FmBp); cl-4.services.conductor gen 2 (session_015gaHdcGCRTfgHtEbsosheY); cl-4.services.pipeline (session_015gaHda263mN2dj6rQeeZEn).
