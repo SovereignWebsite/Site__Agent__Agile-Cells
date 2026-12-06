@@ -2,7 +2,7 @@
 
 Newest first, UTC.
 
-- 2026-12-06 04:43: Dinis: the Head of production stays in the Production Office; a new seat, Delivery manager, runs the Workshop (it does the deliveries). Told cl-4.infra to change the request's lead seat before the push. Open with Dinis: who holds Delivery manager; releases and distribution placement.
+- 2026-12-06 04:43: Dinis: the Head of production stays in the Production Office; a new seat, Delivery manager, runs the Workshop (it does the deliveries). cl-4.infra amended the request (IaC 0fa1002, unpushed; it holds the push until the roles are settled and Dinis says yes in its session). Open with Dinis: who holds Delivery manager; releases and distribution placement.
 - 2026-12-06 04:40: Dinis said "Yes create the repository" here (04:40:05 UTC); cl-4.infra read it at source but its push of 4a18c98 was refused again by its own permission check. It needs his yes in cl-4.infra's session.
 - 2026-12-06 04:37: Dinis: the Head of production runs the Workshop. Asked him which agent: cl-1.head-of-production or a new cl-4 one. cl-4.infra noted the seat as lead in the request (IaC 4a18c98, replaces 5eb09c8; keeper me until the holder is named).
 - 2026-12-06 04:36: cl-4.infra found Dinis's "all five" (04:33:28 UTC) and added the five deliveries to the Workshop request: SovereignWebsite__IaC 5eb09c8 (replaces 87bac95), not pushed, waits on Dinis's yes in its session. Lead still open; candidates given to Dinis from the Production Office org chart.
