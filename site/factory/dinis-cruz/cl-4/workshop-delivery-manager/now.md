@@ -11,6 +11,7 @@ Gen 1, session https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj. Parent: 
 - 2026-12-06 05:22Z: both silent drafts v0.1 shown to Dinis (streaming-tonight 41 s, Workshop c5e2591; four-modes-one-vault 85 s, 6a15b7b). Renders only in this container's scratch (not durable). Open with Dinis: TMDB terms and poster shot, end-card address, six claims questions (four-modes CLAIMS.md), audio yes and an ElevenLabs key (in cl-4.workshop.audio's session).
 - 2026-12-06 14:21Z: F-0021 Black Hat presentation animations assigned to the Workshop (relayed by my parent); added to deliveries.md. Request not yet on Site__Factory dev. Maker not started: waits on Dinis's word.
 - 2026-12-06 14:31Z: all four moves done (F-0012 a0da4ea, F-0014 9f7f30c, F-0015 774a9df, F-0013 9f4ddd7/b96163d), each checked and pointed at in deliveries.md.
+- 2026-12-06 15:05Z: composer promo (two parts) offered to the Workshop by cl-4.services.conductor gen 2; taken, in deliveries.md; maker waits on Dinis's word; needs listed.
 
 ## Open
 - No cross-account asks or new sessions: held until Dinis's morning review.
