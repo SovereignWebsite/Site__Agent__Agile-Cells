@@ -66,7 +66,7 @@ Stale or missing:
 ## Studio Workshop: AgileCell__Studio__Workshop (requested, not yet made)
 - Dinis Cruz, 6 Dec 2026 ~04:32 UTC, in this session: "I actually think Studio Workshop is the best one ... in the studio we have the production office, which is the management, and then this is the workshop, where basically, things are being worked on."
 - The Studio's execution cell, next to AgileCell__Studio__Production-Office (the management). Holds deliveries as pieces of the puzzle; their releases go through it. Pieces, all five deliveries (Dinis, ~04:33 UTC 6 Dec, in this session: "yes, all five deliveries go into the Workshop"): SovereignWeb-Site/Site__Delivery__F-0012__Bookvault, F-0013__Audio-Genius, F-0014__Team-Visualisation, F-0015__SG-Send, F-0016__Streaming-Comedy-Movies (F-0016 worked from the ChatGPT side: Codex Agent, ChatGPT, Dot, Work Agent). Each delivery's own work stays with cl-4.services.conductor; its releases go through the Workshop.
-- Maintainer: cl-4.agile-cells.conductor (proposed). Lead: to be named by Dinis.
+- Maintainer: cl-4.agile-cells.conductor. Lead: the Head of production seat (Dinis Cruz, 6 Dec 2026, in this session: "Yes, I think head of production is a good title, the one that runs the workshop."). Which agent holds it for the Workshop (cl-1.head-of-production, the Production Office's incumbent on account 1, or a new account 4 head of production) is open with Dinis; until then the IaC request names me as keeper.
 
 ## Not cells (account-wide agents, kept here for reference)
 
