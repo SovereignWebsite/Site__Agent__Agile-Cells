@@ -14,7 +14,7 @@
     "basis": "Dinis Cruz in its session, 6 Dec 2026 ~04:46 UTC: \"you start the delivery manager, name is fine\""
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-4.agile-cells.conductor@dinis, by send_message",
+  "reports_to": "cl-4.agile-cells.conductor@dinis gen 2 (session_015gaHdcSXY2VMQow5dJ9Z7U; gen 1 recycled), by send_message",
   "key": {
     "where": "site/keys/cl-4.workshop.delivery-manager.json (this repository, c6380bb)",
     "fingerprint": "sha256:b0cb943153def58f",
@@ -26,7 +26,7 @@
     "read": "SovereignWeb-Site/Site__Delivery__F-0012..F-0016 and Site__Factory, by shallow clone",
     "workshop": "SovereignWebsite/AgileCell__Studio__Workshop dev: keeper and lead since 6 Dec 04:50Z (IaC 527de57); key there f0efc72; cell.json fixed 35649a4"
   },
-  "state": "active",
+  "state": "recycling: handover in restart.md; gen 2 started by the parent",
   "waiting_on": [
     {
       "what": "the moves of F-0012 to F-0015 (move plan)",
@@ -34,5 +34,5 @@
       "since": "2026-12-06T04:49Z"
     }
   ],
-  "updated": "2026-12-06T04:54Z"
+  "updated": "2026-12-06T15:50Z"
 }
