@@ -13,7 +13,7 @@ The move of each delivery from Site__Factory into its own repository, and the de
 
 | Delivery | Repository (dev) | Phase in Site__Factory | Version | Waiting on |
 |---|---|---|---|---|
-| F-0012 Bookvault | initial commit only, d296f2f | 3 Make | v1 | Dinis |
+| F-0012 Bookvault | moved in, a0da4ea (6 Dec) | 3 Make | v1 | Dinis |
 | F-0013 Audio Genius | initial commit only, 670e99b | 5 Package | v2 | Dinis |
 | F-0014 Team Visualisation | initial commit only, 432aed6 | 4 Check, passed | v1 | Dinis |
 | F-0015 SG/Send | initial commit only, 9cb4f8a | 5 Package | v1 | the repository and the build; Dinis |
@@ -23,7 +23,7 @@ No tags or GitHub-style releases exist in any of the five repositories. F-0012 t
 
 ## F-0012 Bookvault
 - **What:** a video and a LinkedIn post about printing a book on demand and shipping it to the UK and EU through the bookvault.app API, from Dinis's recording, with the making-of on the page.
-- **Repository:** SovereignWeb-Site/Site__Delivery__F-0012__Bookvault, dev d296f2f "Initial commit" (6 Dec 03:41Z). No content yet.
+- **Repository:** SovereignWeb-Site/Site__Delivery__F-0012__Bookvault, dev a0da4ea: the work moved in from Site__Factory (move 1, cl-4.services.conductor, told me 14:20Z); Site__Factory keeps only request.json and status.json (ab14119). The critic checks the move next.
 - **Latest work (Site__Factory):** 15b95ce, 5 Dec 11:53Z, "F-0012 flow: no transcript words in public files". State making, phase 3 Make, v1. Portrait cut v0.1 and post v0.1 made 11:12Z 5 Dec; cut v0.2 and post v0.2 (contact rule applied) shown to Dinis 11:52Z. Drafts held out of public git.
 - **Who (recorded):** cl-8.services.bookvault@dinis gen 1 (session_015gaHdagj1SczNugxyGHbBb), conductor cl-8.services.conductor gen 4.
 - **Open:** Dinis's first look at the cut and post; the Wardley fix; whether drafts may go in the public repository before sign-off. Then the critic and sign-off.
