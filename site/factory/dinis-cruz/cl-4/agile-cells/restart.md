@@ -10,6 +10,6 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 
 ## Hand-over state (gen 1, 6 Dec 2026 04:50 UTC, context 310k of the 375k recycle point)
 - My team: cl-4.workshop.delivery-manager@dinis (session_015gaHdctMJi14GBcRWvXznj), lead of AgileCell__Studio__Workshop; I am its parent. Its first job (deliveries.md) is done; it is idle.
-- Open: the Workshop keeper change (delivery manager as keeper and lead, me as maintainer, cell.json fix), asked of cl-4.infra 04:49 UTC.
+- Done: Workshop keeper change (IaC 527de57) and cell.json (35649a4). Open (15:05 UTC): delivery manager gen 1 is ♻️; its gen 2 waits on Dinis's yes (then start it from its restart.md, brief as gen 1's, and archive gen 1 after the final checks). Makers for F-0021 and the composer promo wait on Dinis's word in the delivery manager's session.
 - Report to cl-4.maestro gen 4 (session_015gaHddmZJMh6NdK9CnGiTe). Cross-account asks (cl-3, accounts 1 and C) on hold until Dinis's morning review.
 - Rules from Dinis kept in role.md (cells reused, deliveries unique) and cells.md (Studio roles).

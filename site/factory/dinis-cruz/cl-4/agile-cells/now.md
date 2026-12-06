@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-06 15:05: the delivery manager is ♻️ at about 240k (recycle by 300k), handover in its restart.md; it asks me to start its gen 2. Asked Dinis for his yes (my brief: starting sessions needs it). I am at 345k of 375k: my own handover is in restart.md. Roster: composer promo added; services conductor now gen 2.
 - 2026-12-06 14:19: cl-4.services.conductor routed F-0021 (Black Hat presentation animations, due today) to the Workshop. Told it the delivery manager owns it and starts its maker at Dinis's word; briefed the delivery manager. Context 335k of 375k: handover soon.
 - 2026-12-06 04:56: the delivery manager reports Dinis asked it (in its session, ~04:55 UTC) for two films in the Workshop (F-0016 material) and it started cl-4.workshop.audio@dinis (session_015gaHdd74Xuz5uZfynudYyD) at his word. Added to the roster.
 - 2026-12-06 04:53: Workshop set up by its keeper: key f0efc72, cell.json and agents.json 35649a4, checks passed. The Workshop is complete; its deliveries wait on Dinis and cl-4.services.conductor's move plan.

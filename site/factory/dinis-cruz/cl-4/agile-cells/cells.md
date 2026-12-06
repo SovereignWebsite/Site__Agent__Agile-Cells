@@ -76,6 +76,7 @@ Stale or missing:
 - Production Office (management): Head of production (lead), Studio manager (studio matters), Finance, Distribution (all of it).
 - Workshop (execution, responsible for delivery): Delivery manager (lead): cl-4.workshop.delivery-manager@dinis, session_015gaHdctMJi14GBcRWvXznj, started 04:46 UTC 6 Dec by cl-4.agile-cells.conductor at Dinis's word ("you start the delivery manager, name is fine"); each new delivery gets new agents of its own; the deliveries' releases go through the Workshop.
 - Sixth piece (6 Dec, Dinis in cl-4.services.conductor's session; it gave ~14:25 UTC, later than its 14:18 message, so the time is unconfirmed): F-0021 Black Hat presentation animations, due 6 Dec; repository Site__Delivery__F-0021__Black-Hat-Presentation asked of cl-4.infra. Its maker to be started by the delivery manager at Dinis's word.
+- Seventh piece: a composer promo (two parts), relayed by cl-4.services.conductor gen 2 (session_015gaHdcGCRTfgHtEbsosheY); its maker, like F-0021's, waits on Dinis's word. F-0012 to F-0015 moved into their own repositories by 14:30 UTC 6 Dec.
 - Workshop members (6 Dec): cl-4.workshop.audio@dinis gen 1 (session_015gaHdd74Xuz5uZfynudYyD), started by the delivery manager at Dinis's word in its session (~04:55 UTC) for two F-0016 films (briefs: Workshop dev d65884e, productions/).
 - Creative director, Art director, Story editor, Audience panel: Production Office seats that join the Workshop for a delivery as needed (Dinis, 6 Dec ~04:46 UTC, in this session: "Yes, we can join them as needed").
 
@@ -89,7 +90,7 @@ Stale or missing:
 | cl-4.counsel | session_015gaHda71UMJjMhSxMcTB1d |
 | cl-4.sherpa | session_015gaHdbMTu4qJYrDzF3H3fD |
 | cl-4.infra | session_015gaHde6kToHbUHDD8AN72E |
-| cl-4.services.conductor (the Factory of services) | session_015gaHdb3HmLGC89s6FhSJmR |
+| cl-4.services.conductor gen 2 (the Factory of services) | session_015gaHdcGCRTfgHtEbsosheY |
 | cl-4.agent-map.conductor (Agent Map; its cell repository not yet made) | session_015gaHdd1q1iJyWAU6nhF4zB |
 | cl-4.github (home Site__Agent__GitHub not yet made) | session_015gaHdbCzB5UAU7kbKd84p5 |
 | cl-4.abp | session_015gaHdauHJFrh5sNmknvUjw |
