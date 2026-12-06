@@ -71,7 +71,7 @@ No tags or GitHub-style releases exist in any of the five repositories. F-0012 t
 - **Needs from Dinis:** a consent record from the composer (what may be used, where, credit); which published tracks and assets; length and format per part; channels; whether a voice is wanted; paid generation only on his yes.
 
 ## F-0023 Rocks Lane padel ad (new, 6 Dec 17:57Z)
-- **Source:** cl-4.services.conductor gen 2, from Dinis in its session ~17:50 UTC (verbatim there): a public ad for a MATCHi TV streaming service available at Rocks Lane, with recent and future matches, plus research on data feeds from the padel association (tournaments, player rankings), done in the cell that works on the delivery. Posting via Buffer. After F-0021.
+- **Source:** filed as F-0023 in Site__Factory dev 4643225 (board row padel-stream-ad). cl-4.services.conductor gen 2, from Dinis in its session ~17:50 UTC (verbatim there): a public ad for a MATCHi TV streaming service available at Rocks Lane, with recent and future matches, plus research on data feeds from the padel association (tournaments, player rankings), done in the cell that works on the delivery. Posting via Buffer. After F-0021.
 - **Who:** stays in the Workshop (cl-4.agile-cells.conductor gen 2, 17:58Z; the only padel cell, account 1's AgileCell__Video__Padel-Plays, films plays, not ads, and is flagged to Dinis as an option); maker started only at Dinis's word.
 - **Needs from Dinis:** which padel association; permission from the club and the streaming service for a public ad; players are private people (consent, or no names); length and channels.
 
