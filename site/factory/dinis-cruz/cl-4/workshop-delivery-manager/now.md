@@ -19,7 +19,9 @@ Gen 2, session https://claude.ai/code/session_015gaHdb5H4g8pa5QywZ5Wrd (from 7 D
 - 2026-12-07 03:28Z: blackhat (F-0021) set up (key 8df24cc); clip 3 first pass (Workshop d51aaf3). Dinis in its session (~03:25Z): outcome is a PowerPoint with the three videos and placeholder slides; clip 1 shows the scale of our agents. No Higgsfield, Suno or ElevenLabs access there; told it to brief cl-4.workshop.audio for a quote and batch media questions in its v1 ping.
 - 2026-12-07 03:34Z: padel (F-0023) set up (key fe81104); draft v0.1 and research v0.1 at Workshop c2a6b0b (silent 35 s vertical, frames blurred, no players named); 720p preview shown to Dinis in its session. Its five questions for Dinis are in BRIEF.md (association; club and MATCHi permission, whose ad; future LTA dates; length, format, channels; audio). Nothing public.
 - 2026-12-07 03:36Z: F-0023 v1 done (padel's done-ping; checked: BRIEF, CLAIMS, SCRIPT, RESEARCH, film sources at Workshop c2a6b0b; render outside git; Dinis saw the 720p preview). Pinged Dinis in this session with its five questions batched; padel idle until answered.
+- 2026-12-07 03:38Z: F-0022 v1 done (composer's done-ping; sources at Workshop fcea97d: promo 41 s 9:16 and clip 65 s 16:9, music only from the composer's own uploads, unnamed in git and on screen; Dinis saw the 720p in its session). Pinged Dinis with its five questions batched.
 
 ## Open
 - F-0023: five questions for Dinis (in this session, 03:36Z).
+- F-0022: five questions for Dinis (in this session, 03:38Z).
 - No cross-account asks or new sessions: held until Dinis's morning review.
