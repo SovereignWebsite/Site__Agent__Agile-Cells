@@ -26,7 +26,7 @@
     "read": "SovereignWeb-Site/Site__Delivery__F-0012..F-0016 and Site__Factory, by shallow clone",
     "workshop": "SovereignWebsite/AgileCell__Studio__Workshop dev: keeper and lead since 6 Dec 04:50Z (IaC 527de57); key there f0efc72; cell.json fixed 35649a4"
   },
-  "state": "gen 2 taking over: makers F-0021, F-0022, F-0023 working on v1; one ping to Dinis per delivery, only when v1 is fully done",
+  "state": "v1 of F-0021, F-0022, F-0023 shown; F-0022 and F-0023 wait on Dinis; F-0021 in an hourly loop to 08:00Z with designer and storyteller",
   "waiting_on": [
     {
       "what": "v1 of F-0021, F-0022, F-0023",
@@ -39,7 +39,7 @@
       "since": "2026-12-06T05:22Z"
     }
   ],
-  "updated": "2026-12-07T03:40Z",
+  "updated": "2026-12-07T03:58Z",
   "previous_sessions": [
     {
       "generation": 1,
@@ -68,6 +68,16 @@
       "agent": "cl-4.workshop.audio@dinis",
       "delivery": "F-0016 films audio",
       "session": "https://claude.ai/code/session_015gaHdd74Xuz5uZfynudYyD"
+    },
+    {
+      "agent": "cl-4.workshop.designer@dinis",
+      "delivery": "F-0021",
+      "session": "https://claude.ai/code/session_015gaHdcchDEC8Fhs3NHu2yy"
+    },
+    {
+      "agent": "cl-4.workshop.storyteller@dinis",
+      "delivery": "F-0021",
+      "session": "https://claude.ai/code/session_015gaHdcH8ybwswW8CmbDSaH"
     }
   ]
 }
