@@ -1,24 +1,24 @@
 {
   "agent": "cl-4.workshop.delivery-manager@dinis",
   "name": "cl-4.workshop.delivery-manager",
-  "generation": 1,
+  "generation": 2,
   "account": "cl-4",
   "owner": "dinis-cruz",
   "project": "Studio Workshop (AgileCell__Studio__Workshop, requested): the Studio's execution cell",
   "role": "Delivery manager: leads the Workshop, responsible for its deliveries (F-0012 to F-0016) and their releases. Not each delivery's own work (cl-4.services.conductor).",
-  "session": "https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj",
-  "started": "2026-12-06T04:46Z",
+  "session": "https://claude.ai/code/session_015gaHdb5H4g8pa5QywZ5Wrd",
+  "started": "2026-12-07T03:23Z",
   "started_by": {
-    "agent": "cl-4.agile-cells.conductor@dinis (gen 1)",
-    "session": "https://claude.ai/code/session_015gaHdc7tcCqhg5Szo6FmBp",
-    "basis": "Dinis Cruz in its session, 6 Dec 2026 ~04:46 UTC: \"you start the delivery manager, name is fine\""
+    "agent": "cl-4.agile-cells.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHdcSXY2VMQow5dJ9Z7U",
+    "basis": "Dinis Cruz in its session, 7 Dec 2026 ~03:22 UTC: \"continue here. Do the workshop here.\""
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-4.agile-cells.conductor@dinis gen 2 (session_015gaHdcSXY2VMQow5dJ9Z7U; gen 1 recycled), by send_message",
   "key": {
-    "where": "site/keys/cl-4.workshop.delivery-manager.json (this repository, c6380bb)",
-    "fingerprint": "sha256:b0cb943153def58f",
-    "signing_fingerprint": "sha256:e799e0442f72f0d8",
+    "where": "site/keys/cl-4.workshop.delivery-manager.json (this repository and AgileCell__Studio__Workshop; swap signed by gen 1: here 2cbeb91, Workshop 33a9694)",
+    "fingerprint": "sha256:caef1a87fe738013",
+    "signing_fingerprint": "sha256:6faf9d0c31f3abc4",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -26,13 +26,48 @@
     "read": "SovereignWeb-Site/Site__Delivery__F-0012..F-0016 and Site__Factory, by shallow clone",
     "workshop": "SovereignWebsite/AgileCell__Studio__Workshop dev: keeper and lead since 6 Dec 04:50Z (IaC 527de57); key there f0efc72; cell.json fixed 35649a4"
   },
-  "state": "recycling: handover in restart.md; gen 2 started by the parent",
+  "state": "gen 2 taking over: makers F-0021, F-0022, F-0023 working on v1; one ping to Dinis per delivery, only when v1 is fully done",
   "waiting_on": [
     {
-      "what": "the moves of F-0012 to F-0015 (move plan)",
-      "who": "Dinis, then cl-4.services.conductor",
-      "since": "2026-12-06T04:49Z"
+      "what": "v1 of F-0021, F-0022, F-0023",
+      "who": "the three makers",
+      "since": "2026-12-07T03:22Z"
+    },
+    {
+      "what": "F-0016 films: TMDB terms, end-card address, CLAIMS.md questions, audio yes",
+      "who": "Dinis",
+      "since": "2026-12-06T05:22Z"
     }
   ],
-  "updated": "2026-12-06T15:50Z"
+  "updated": "2026-12-07T03:40Z",
+  "previous_sessions": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj",
+      "from": "2026-12-06T04:46Z",
+      "to": "2026-12-07T03:22Z"
+    }
+  ],
+  "children": [
+    {
+      "agent": "cl-4.workshop.blackhat@dinis",
+      "delivery": "F-0021",
+      "session": "https://claude.ai/code/session_015gaHdbnWYCNtjPSJZ4zp6u"
+    },
+    {
+      "agent": "cl-4.workshop.composer@dinis",
+      "delivery": "F-0022",
+      "session": "https://claude.ai/code/session_015gaHdbfFEWQj7pmNmXY6z4"
+    },
+    {
+      "agent": "cl-4.workshop.padel@dinis",
+      "delivery": "F-0023",
+      "session": "https://claude.ai/code/session_015gaHdcHPcP1GgEx6XSkTBx"
+    },
+    {
+      "agent": "cl-4.workshop.audio@dinis",
+      "delivery": "F-0016 films audio",
+      "session": "https://claude.ai/code/session_015gaHdd74Xuz5uZfynudYyD"
+    }
+  ]
 }

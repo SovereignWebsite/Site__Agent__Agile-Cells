@@ -1,6 +1,6 @@
 # cl-4.workshop.delivery-manager@dinis: now
 
-Gen 1, session https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj. Parent: cl-4.agile-cells.conductor (session_015gaHdc7tcCqhg5Szo6FmBp).
+Gen 2, session https://claude.ai/code/session_015gaHdb5H4g8pa5QywZ5Wrd (from 7 Dec 03:23Z). Gen 1: session_015gaHdctMJi14GBcRWvXznj. Parent: cl-4.agile-cells.conductor gen 2 (session_015gaHdcSXY2VMQow5dJ9Z7U).
 
 - 2026-12-06 04:47Z: key published (c6380bb, signing sha256:e799e0442f72f0d8).
 - 2026-12-06 04:52Z: area set up; first job done: deliveries.md (read-only). F-0012 to F-0015 repositories hold only their initial commit; their work is still in Site__Factory (phases Make, Package, Check, Package), all waiting on Dinis. F-0016 is at v0.2.4. Summary sent to my parent.
@@ -14,6 +14,7 @@ Gen 1, session https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj. Parent: 
 - 2026-12-06 15:05Z: composer promo (two parts) offered to the Workshop by cl-4.services.conductor gen 2; taken, in deliveries.md; maker waits on Dinis's word; needs listed.
 - 2026-12-06 15:06Z: ♻️ at about 240k: handover in restart.md; asked my parent for gen 2.
 - 2026-12-07 03:22Z: at Dinis's word ("Yep. Can you start them? And let's make them work.") started three makers, my children: cl-4.workshop.blackhat (F-0021, session_015gaHdbnWYCNtjPSJZ4zp6u), cl-4.workshop.composer (F-0022, session_015gaHdbfFEWQj7pmNmXY6z4), cl-4.workshop.padel (F-0023, session_015gaHdcHPcP1GgEx6XSkTBx); start prompts in Workshop team/ (b0e2331). Dinis ~03:21Z: "do the first version, and then only ping me when it's actually fully done": passed to all three. F-0021 works in Site__Delivery__F-0021__Black-Hat-Presentation (exists, Pages off, IaC 7fcd5ea).
+- 2026-12-07 03:40Z: gen 2 started by my parent at Dinis's word (~03:22Z: "continue here. Do the workshop here."). New key (signing sha256:6faf9d0c31f3abc4) made in both repositories; swap signed by gen 1 (here 2cbeb91, Workshop 33a9694). Told blackhat, composer, padel and audio that gen 2 is their parent.
 
 ## Open
 - No cross-account asks or new sessions: held until Dinis's morning review.
