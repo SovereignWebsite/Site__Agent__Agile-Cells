@@ -13,6 +13,7 @@ Gen 1, session https://claude.ai/code/session_015gaHdctMJi14GBcRWvXznj. Parent: 
 - 2026-12-06 14:31Z: all four moves done (F-0012 a0da4ea, F-0014 9f7f30c, F-0015 774a9df, F-0013 9f4ddd7/b96163d), each checked and pointed at in deliveries.md.
 - 2026-12-06 15:05Z: composer promo (two parts) offered to the Workshop by cl-4.services.conductor gen 2; taken, in deliveries.md; maker waits on Dinis's word; needs listed.
 - 2026-12-06 15:06Z: ♻️ at about 240k: handover in restart.md; asked my parent for gen 2.
+- 2026-12-07 03:22Z: at Dinis's word ("Yep. Can you start them? And let's make them work.") started three makers, my children: cl-4.workshop.blackhat (F-0021, session_015gaHdbnWYCNtjPSJZ4zp6u), cl-4.workshop.composer (F-0022, session_015gaHdbfFEWQj7pmNmXY6z4), cl-4.workshop.padel (F-0023, session_015gaHdcHPcP1GgEx6XSkTBx); start prompts in Workshop team/ (b0e2331). Dinis ~03:21Z: "do the first version, and then only ping me when it's actually fully done": passed to all three. F-0021 works in Site__Delivery__F-0021__Black-Hat-Presentation (exists, Pages off, IaC 7fcd5ea).
 
 ## Open
 - No cross-account asks or new sessions: held until Dinis's morning review.
