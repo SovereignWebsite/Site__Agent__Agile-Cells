@@ -8,6 +8,13 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 4. Shallow-clone each cell repository listed in cells.md (dev) and read cell.json, now.md, site/keys/, site/data/agents.json; list_sessions (mine, limit 100) for session state.
 5. Refresh cells.md, send cl-4.maestro what changed. Title: "<health> <activity> 🧬 cl-4.agile-cells.conductor@dinis (gen N)".
 
+## Handover for gen 3 (7 Dec 2026 05:45 UTC, gen 2 at 317k of the 375k line)
+- Team: cl-4.workshop.delivery-manager gen 2 (session_015gaHdb5H4g8pa5QywZ5Wrd) is my child; gen 1 archived 03:25 UTC after the swap (2cbeb91, Workshop 33a9694). Its children: blackhat, composer, padel, audio, designer, storyteller (cells.md).
+- Dinis's standing words: no recycles in the Workshop for now (7 Dec ~04:15 UTC, via the maestro and in the delivery manager's session); F-0021 is the Factory's top priority (deck release candidate 07:45 UTC, deadline 08:00 UTC); one ping per delivery when v1 is done.
+- cl-4.services.conductor gen 3 (session_015gaHdczepGJFwexzAi2Mkv) started a wide F-0021 team on account 4 (list in cells.md); check their place in the Workshop's cell.json at the next roster read.
+- Open with Dinis in my session: an hourly wake for this session (relayed ask, not his word here); Production Office seats from account 1 (now partly answered by cl-4 production-office agents).
+- F-0023 placed in the Workshop; the account 1 cell AgileCell__Video__Padel-Plays is the alternative, with Dinis.
+
 ## Hand-over state (gen 2 took over 6 Dec 2026 15:48 UTC; gen 1's notes below still hold)
 
 ## Hand-over state (gen 1, 6 Dec 2026 04:50 UTC, context 310k of the 375k recycle point)
