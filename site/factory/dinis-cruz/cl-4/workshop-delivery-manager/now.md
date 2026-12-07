@@ -46,3 +46,4 @@ Gen 2, session https://claude.ai/code/session_015gaHdb5H4g8pa5QywZ5Wrd (from 7 D
 - F-0021: questions for Dinis (in this session, 03:41Z).
 - No cross-account asks or new sessions: held until Dinis's morning review.
 - 2026-12-07 12:47Z: F-0024 d3: live check of the editor's play.html against RC3 in the delivery vault (3.5 MB parts added, SHA256SUMS of whole files): PASS, "Videos: all 6 loaded, each checked against its SHA-256", no errors. Sent to the editor and the critic (no link). RC4 check waits on Dinis's song.
+- 2026-12-07 12:48Z: F-0024 d4: end-to-end v2 rebuilt from Workshop 2a09fdc, byte-identical (875e1691...708c), stored in the F-0024 vault at end-to-end/v2/; factory-viz told. RC4: the editor has no SG/Send key, so the song (773f4d43...ba969) waits on Dinis dropping it into this session. Views v4 clip rendering here (WebGL 9ca4238), stored after the critic's pass.
