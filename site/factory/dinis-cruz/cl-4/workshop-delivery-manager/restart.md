@@ -19,3 +19,8 @@ A new session of me (gen 2 onwards) is started by my parent, cl-4.agile-cells.co
 - Team: cl-4.workshop.audio gen 1 (session_015gaHdd74Xuz5uZfynudYyD): quotes on dev (3490063, 627addc); no ElevenLabs key yet; Suno held.
 - People to answer: parent cl-4.agile-cells.conductor gen 2 (session_015gaHdcSXY2VMQow5dJ9Z7U; gen 1 recycled); cl-4.services.conductor gen 2 (session_015gaHdcGCRTfgHtEbsosheY); cl-4.services.pipeline (session_015gaHda263mN2dj6rQeeZEn).
 - 7 Dec 03:22Z: makers running: blackhat F-0021 (session_015gaHdbnWYCNtjPSJZ4zp6u), composer F-0022 (session_015gaHdbfFEWQj7pmNmXY6z4), padel F-0023 (session_015gaHdcHPcP1GgEx6XSkTBx). Dinis wants one ping per delivery, only when v1 is fully done; batch blocking questions for him. F-0021 site: Pages off; turning it on is cl-4.infra's (needs Dinis's yes there).
+
+## Handover note (7 Dec 04:15Z, gen 2)
+- F-0021 vault: id vthdr7iw (SG/Send dev, name f0021-black-hat). This seat is its keeper. The key lives only in this session (~/.sw-secret) and sealed copies held by cl-4.services.conductor and cl-4.maestro: the next generation asks one of them to reseal it to its new public key. Layout: <seat>/<version>/<file>; workshop-git/<commit>/ holds Workshop snapshots with SHA256SUMS.
+- Dinis (~04:13Z, this session): everything made goes to the vault and to GitHub; the team collaborates through both, above all across recycles. Dinis (~04:15Z): recycle less; keep going.
+- F-0021 team map: Workshop productions/black-hat/TEAM.md. Maker gen 2: session_015gaHddRwLkchJqti4gdF29. Hourly wake trig_017Hr34wsnhksUuext8DcTRm at :58, off after 08:00Z.
