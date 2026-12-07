@@ -15,6 +15,7 @@ Gen 2, session https://claude.ai/code/session_015gaHdb5H4g8pa5QywZ5Wrd (from 7 D
 - 2026-12-06 15:06Z: ♻️ at about 240k: handover in restart.md; asked my parent for gen 2.
 - 2026-12-07 03:22Z: at Dinis's word ("Yep. Can you start them? And let's make them work.") started three makers, my children: cl-4.workshop.blackhat (F-0021, session_015gaHdbnWYCNtjPSJZ4zp6u), cl-4.workshop.composer (F-0022, session_015gaHdbfFEWQj7pmNmXY6z4), cl-4.workshop.padel (F-0023, session_015gaHdcHPcP1GgEx6XSkTBx); start prompts in Workshop team/ (b0e2331). Dinis ~03:21Z: "do the first version, and then only ping me when it's actually fully done": passed to all three. F-0021 works in Site__Delivery__F-0021__Black-Hat-Presentation (exists, Pages off, IaC 7fcd5ea).
 - 2026-12-07 03:40Z: gen 2 started by my parent at Dinis's word (~03:22Z: "continue here. Do the workshop here."). New key (signing sha256:6faf9d0c31f3abc4) made in both repositories; swap signed by gen 1 (here 2cbeb91, Workshop 33a9694). Told blackhat, composer, padel and audio that gen 2 is their parent.
+- 2026-12-07 03:27Z: gen 1 confirmed nothing unpushed and stopped; my parent archived it (03:25Z, b9fa6ed). cl-4.workshop.audio reports to me: both quotes on dev wait for Dinis's yes in its session; no ElevenLabs key, no Suno; nothing generated or paid for; it waits for the revised four-modes SCRIPT.md (after Dinis's answers to the open F-0016 questions).
 
 ## Open
 - No cross-account asks or new sessions: held until Dinis's morning review.
