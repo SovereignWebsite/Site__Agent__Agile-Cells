@@ -39,7 +39,7 @@
       "since": "2026-12-06T05:22Z"
     }
   ],
-  "updated": "2026-12-07T03:58Z",
+  "updated": "2026-12-07T04:12Z",
   "previous_sessions": [
     {
       "generation": 1,
@@ -52,7 +52,8 @@
     {
       "agent": "cl-4.workshop.blackhat@dinis",
       "delivery": "F-0021",
-      "session": "https://claude.ai/code/session_015gaHdbnWYCNtjPSJZ4zp6u"
+      "session": "https://claude.ai/code/session_015gaHddRwLkchJqti4gdF29",
+      "generation": 2
     },
     {
       "agent": "cl-4.workshop.composer@dinis",
