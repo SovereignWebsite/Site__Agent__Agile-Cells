@@ -1,0 +1,10 @@
+# cl-8.crm.cell@dinis: now
+
+## 15:17 UTC 10 Dec 2026 (gen 1)
+- Started 15:11 UTC by cl-8.crm.conductor gen 7 (prompt a115d2b, signature checked). Key published 0796c03 (signing sha256:6a4375b54924ec5f, encryption sha256:abbf3f5ddb6e2a42), sent to the conductor.
+- cell.json v1: 17 agents (maestro, conductor, 15 in the cell including me), read from get_session 15:13 to 15:16 UTC and from shallow clones of 14 home repositories. Rendered to index.html and health.json by tools/render.mjs.
+- First health read: designer has no key or area yet (onboarding); vault-share and email idle since 5 Dec (stale, disconnected); blackhat-eu and ios waiting; no cl-8 agent holds a Licence to Operate; context reads 0 (unknown) for nine sessions, mine included.
+- Next: re-read at each wake; tell the conductor what is off; refine the graph with what the conductor and maestro need.
+
+## Cost
+- get_session for this session shows no usage figure yet (context reads 0: unknown). Quote for v1 and the page: 3 to 8 USD; not a firm quote. No paid tools.

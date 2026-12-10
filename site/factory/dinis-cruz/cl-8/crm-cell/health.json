@@ -1,0 +1,116 @@
+{
+ "cell": "cl-8.crm",
+ "read": {
+  "sessions": "get_session, 2026-12-10 15:13 to 15:16 UTC",
+  "repositories": "dev, shallow clones, 2026-12-10T15:17Z (Site__Agent__Maestro dd20863, Site__Agent__Conductor d199804, Site__Agent__CRM 6d4622d, Site__Agent__UX 30c5a49, Site__Agent__LLM 2735d0c, Site__Agent__Dev-iOS dd32aba, Site__Agent__Security f9872ec, Site__Agent__QA 9ea7fb2, Site__Agent__Researcher 8ef5579, Site__Agent__Ontologist 2dd84f1, Site__Agent__Librarian bb3b8ab, Site__Agent__Design 9fdb3ea, Site__Agent__Outreach 58f9cc2, Site__Agent__Agile-Cells 0796c03)",
+  "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent",
+  "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
+  "sessions_at": "2026-12-10T15:16:00Z"
+ },
+ "rules": {
+  "stale_hours": 48,
+  "near_mark": 0.9
+ },
+ "counts": {
+  "bad": 1,
+  "warn": 7,
+  "info": 11
+ },
+ "findings": [
+  {
+   "agent": "cl-8.crm.designer@dinis",
+   "severity": "bad",
+   "what": "no key at Site__Agent__Design site/keys/cl-8.crm.designer.json"
+  },
+  {
+   "agent": "cl-8.crm.vault-share@dinis",
+   "severity": "warn",
+   "what": "stale: no activity since 2026-12-05 12:24 UTC"
+  },
+  {
+   "agent": "cl-8.crm.email@dinis",
+   "severity": "warn",
+   "what": "stale: no activity since 2026-12-05 12:25 UTC"
+  },
+  {
+   "agent": "cl-8.crm.blackhat-eu@dinis",
+   "severity": "warn",
+   "what": "waiting: on Dinis's lane yes; vaults lw6wfak9 and iyrukqrv to be sealed to it"
+  },
+  {
+   "agent": "cl-8.crm.ios@dinis",
+   "severity": "warn",
+   "what": "waiting: asks which CRM app build is current"
+  },
+  {
+   "agent": "cl-8.crm.designer@dinis",
+   "severity": "warn",
+   "what": "no area at Site__Agent__Design site/factory/dinis-cruz/cl-8/crm-designer/"
+  },
+  {
+   "agent": "cl-8.crm.cell@dinis",
+   "severity": "warn",
+   "what": "no area at Site__Agent__Agile-Cells site/factory/dinis-cruz/cl-8/crm-cell/"
+  },
+  {
+   "agent": "cl-8.crm",
+   "severity": "warn",
+   "what": "17 of 17 agents hold no Licence to Operate (SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent)"
+  },
+  {
+   "agent": "cl-8.crm.conductor@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.vault-share@dinis",
+   "severity": "info",
+   "what": "session disconnected (its container is reclaimed; it wakes on a message)"
+  },
+  {
+   "agent": "cl-8.crm.email@dinis",
+   "severity": "info",
+   "what": "session disconnected (its container is reclaimed; it wakes on a message)"
+  },
+  {
+   "agent": "cl-8.crm.llm-dev@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.qa@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.researcher@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.ontologist@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.librarian@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.designer@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.outreach@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.cell@dinis",
+   "severity": "info",
+   "what": "context reads 0: unknown, ask for a read"
+  }
+ ]
+}

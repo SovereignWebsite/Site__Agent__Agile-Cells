@@ -1,0 +1,861 @@
+{
+ "schema": "agile-cell/1",
+ "about": "The cl-8 CRM cell as data: every agent, its home, key, parent, state and licence, and the chain up to the maestro. Rendered by code into index.html and health.json (tools/render.mjs). Facts come only from repositories (shallow clones of dev) and get_session; never typed from memory.",
+ "cell": {
+  "id": "cl-8.crm",
+  "name": "CRM cell (cl-8)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "purpose": "The CRM and the Black Hat Europe follow-up, moved from account B on 10 Dec 2026",
+  "kept_by": "cl-8.crm.cell@dinis",
+  "conductor": "cl-8.crm.conductor@dinis",
+  "maestro": "cl-8.maestro@dinis",
+  "site": "https://agile-cells.agents.sovereignweb.site"
+ },
+ "read": {
+  "sessions": "get_session, 2026-12-10 15:13 to 15:16 UTC",
+  "repositories": "dev, shallow clones, 2026-12-10T15:17Z (Site__Agent__Maestro dd20863, Site__Agent__Conductor d199804, Site__Agent__CRM 6d4622d, Site__Agent__UX 30c5a49, Site__Agent__LLM 2735d0c, Site__Agent__Dev-iOS dd32aba, Site__Agent__Security f9872ec, Site__Agent__QA 9ea7fb2, Site__Agent__Researcher 8ef5579, Site__Agent__Ontologist 2dd84f1, Site__Agent__Librarian bb3b8ab, Site__Agent__Design 9fdb3ea, Site__Agent__Outreach 58f9cc2, Site__Agent__Agile-Cells 0796c03)",
+  "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent",
+  "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
+  "sessions_at": "2026-12-10T15:16:00Z"
+ },
+ "health_rules": {
+  "stale_hours": 48,
+  "near_mark": 0.9
+ },
+ "agents": [
+  {
+   "id": "cl-8.maestro@dinis",
+   "gen": 14,
+   "emoji": "🎼",
+   "kind": "maestro",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "role": "Maestro of account cl-8: starts conductors and cells at Dinis's word",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Maestro",
+    "area": "site/factory/dinis-cruz/cl-8/",
+    "area_present": true,
+    "area_files": [
+     "README.md",
+     "abp-proposals",
+     "account-check.mjs",
+     "account-check.txt",
+     "agent.json",
+     "briefs",
+     "commits.md",
+     "decks",
+     "guidance",
+     "index.html",
+     "jml-ascii.mjs",
+     "jml-drafts",
+     "jml.json",
+     "jml.md",
+     "jml.txt",
+     "key-register.json",
+     "learnings.md",
+     "media",
+     "messages.md",
+     "now.md",
+     "opinions",
+     "outbox",
+     "padel-move.md",
+     "pipeline",
+     "questions.md",
+     "report.json",
+     "restart.md",
+     "role.md",
+     "rules",
+     "sealed",
+     "second-stories",
+     "sessions.json",
+     "setup-map.json",
+     "setup-map.md",
+     "setup.json",
+     "starts",
+     "status",
+     "status.json",
+     "vault"
+    ],
+    "read_at": "dd20863"
+   },
+   "key": {
+    "file": "site/keys/cl-8.maestro-gen14.json",
+    "present": true,
+    "fingerprint": "sha256:acfd1435b6bc4343",
+    "signing_fingerprint": "sha256:c5745d8700e53022",
+    "status": "active"
+   },
+   "parent": null,
+   "model": "default",
+   "recycle_mark": 700000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "review_ready",
+    "session_status": "idle",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:13:30Z",
+    "note": "get_session: unpushed_work true"
+   },
+   "context": {
+    "used_tokens": 319827
+   },
+   "cost_usd": 15.34,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.conductor@dinis",
+   "gen": 7,
+   "emoji": "🧭",
+   "kind": "conductor",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "role": "Conductor of the CRM cell: starts and recycles its agents, reseals vault keys, sets the order",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "area": "site/factory/dinis-cruz/cl-8/crm/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "briefs",
+     "claims.md",
+     "handover",
+     "jml.json",
+     "jml.txt",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "sealed",
+     "sessions.json",
+     "setup.json",
+     "start-prompts",
+     "workers.md"
+    ],
+    "read_at": "d199804"
+   },
+   "key": {
+    "file": "site/keys/cl-8.conductor.crm-7.json",
+    "present": true,
+    "fingerprint": "sha256:3a4b75e643260c4e",
+    "signing_fingerprint": "sha256:504d966aeb9d548f",
+    "status": "active"
+   },
+   "parent": "cl-8.maestro@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:13:27Z",
+    "note": null
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.keeper@dinis",
+   "gen": 4,
+   "emoji": "🛠️",
+   "kind": "agent",
+   "session": "session_015gaHdbu7APNtd5gNLgg298",
+   "role": "Lands work on Site__Tool__CRM dev",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__CRM",
+    "area": "site/factory/dinis-cruz/account-cl-8/cl-8.crm.keeper/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "jml-gen1.json",
+     "jml-gen2.json",
+     "jml-gen3.json",
+     "jml-leaver-gen1.json",
+     "jml.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json",
+     "vouch-gen3.json",
+     "vouch-gen4.json"
+    ],
+    "read_at": "6d4622d"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.keeper-4.json",
+    "present": true,
+    "fingerprint": "sha256:438d95e6b2c3649b",
+    "signing_fingerprint": "sha256:2f55a6f1844cb2f9",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:13:16Z",
+    "note": "started by conductor gen 6 (archived); now under gen 7"
+   },
+   "context": {
+    "used_tokens": 164160
+   },
+   "cost_usd": 2.69,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.vault-share@dinis",
+   "gen": 4,
+   "emoji": "🛠️",
+   "kind": "agent",
+   "session": "session_015gaHdd3vGf4LfPafmcgrhr",
+   "role": "Users share and use vaults between them",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__CRM",
+    "area": "site/factory/dinis-cruz/account-cl-8/cl-8.crm.vault-share/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "jml-gen1.json",
+     "jml-gen2.json",
+     "jml-gen3.json",
+     "jml.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "6d4622d"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.vault-share-4.json",
+    "present": true,
+    "fingerprint": "sha256:ae6004754f024013",
+    "signing_fingerprint": "sha256:c95b610fcb4491ae",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "completed",
+    "session_status": "idle",
+    "connection": "disconnected",
+    "updated_at": "2026-12-05T12:24:43Z",
+    "note": "started by conductor gen 6 (archived); idle since 5 Dec"
+   },
+   "context": {
+    "used_tokens": 148489
+   },
+   "cost_usd": 2.21,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.email@dinis",
+   "gen": 3,
+   "emoji": "🛠️",
+   "kind": "agent",
+   "session": "session_015gaHdbqV8AZt1aL4eFHUZU",
+   "role": "CRM email",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__CRM",
+    "area": "site/factory/dinis-cruz/account-cl-8/cl-8.crm.email/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "jml-gen1.json",
+     "jml-gen2.json",
+     "jml.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "6d4622d"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.email-3.json",
+    "present": true,
+    "fingerprint": "sha256:06795a798a74e083",
+    "signing_fingerprint": "sha256:4568e28bf3d0217d",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "completed",
+    "session_status": "idle",
+    "connection": "disconnected",
+    "updated_at": "2026-12-05T12:25:47Z",
+    "note": "started by conductor gen 6 (archived); idle since 5 Dec"
+   },
+   "context": {
+    "used_tokens": 187848
+   },
+   "cost_usd": 4.28,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.blackhat-eu@dinis",
+   "gen": 1,
+   "emoji": "🎫",
+   "kind": "agent",
+   "session": "session_015gaHdd7nhGWd2Ub11t4N54",
+   "role": "Black Hat Europe follow-up keeper; owns the map",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__CRM",
+    "area": "site/factory/dinis-cruz/account-cl-8/cl-8.crm.blackhat-eu/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "6d4622d"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.blackhat-eu.json",
+    "present": true,
+    "fingerprint": "sha256:0f72dde09a8b8c4f",
+    "signing_fingerprint": "sha256:90fe930d969da135",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "lighter",
+   "recycle_mark": null,
+   "state": {
+    "title_health": "🟡",
+    "bucket": "blocked",
+    "session_status": "idle",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:12:56Z",
+    "note": "on Dinis's lane yes; vaults lw6wfak9 and iyrukqrv to be sealed to it"
+   },
+   "context": {
+    "used_tokens": 175293
+   },
+   "cost_usd": 1.28,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.ux@dinis",
+   "gen": 1,
+   "emoji": "🪄",
+   "kind": "agent",
+   "session": "session_015gaHdcP8dzbvnoFoNFM8EE",
+   "role": "The CRM web pages",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__UX",
+    "area": "site/factory/dinis-cruz/cl-8/crm-ux/",
+    "area_present": true,
+    "area_files": [
+     "2026-12-10__black-hat-pages-shape.md",
+     "agent.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "30c5a49"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.ux.json",
+    "present": true,
+    "fingerprint": "sha256:c847962a56541dae",
+    "signing_fingerprint": "sha256:6fd2bae773ae513a",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:13:26Z",
+    "note": null
+   },
+   "context": {
+    "used_tokens": 194816
+   },
+   "cost_usd": 3.19,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.llm-dev@dinis",
+   "gen": 1,
+   "emoji": "🔧",
+   "kind": "agent",
+   "session": "session_015gaHdaycG3HMGKV9kkMpvM",
+   "role": "The read-only data link (patches for Site__Tool__CRM)",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__LLM",
+    "area": "site/factory/dinis-cruz/cl-8/crm/",
+    "area_present": true,
+    "area_files": [
+     "llm-dev"
+    ],
+    "read_at": "2735d0c"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.llm-dev.json",
+    "present": true,
+    "fingerprint": "sha256:f40626ac57bd0b55",
+    "signing_fingerprint": "sha256:be823e2111794ef2",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:13:27Z",
+    "note": "R39 build waits on the conductor's go; its files sit in cl-8/crm/llm-dev/"
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.ios@dinis",
+   "gen": 1,
+   "emoji": "📱",
+   "kind": "agent",
+   "session": "session_015gaHddMqnPVQsUs91NeEir",
+   "role": "The CRM app",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Dev-iOS",
+    "area": "site/factory/dinis-cruz/cl-8/crm-ios/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "dd32aba"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.ios.json",
+    "present": true,
+    "fingerprint": "sha256:695486d6b61afe75",
+    "signing_fingerprint": "sha256:4b69c827d784aa3b",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟡",
+    "bucket": "blocked",
+    "session_status": "idle",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:12:09Z",
+    "note": "asks which CRM app build is current"
+   },
+   "context": {
+    "used_tokens": 164933
+   },
+   "cost_usd": 2.24,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.security@dinis",
+   "gen": 1,
+   "emoji": "🛡️",
+   "kind": "agent",
+   "session": "session_015gaHdeC6RnLKSKJmd7a61L",
+   "role": "Security reviews",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Security",
+    "area": "site/factory/dinis-cruz/cl-8/crm-security/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "patches",
+     "restart.md",
+     "reviews",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "f9872ec"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.security.json",
+    "present": true,
+    "fingerprint": "sha256:ad18d92fa45b5b7f",
+    "signing_fingerprint": "sha256:aa9a2af34327ab4f",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "completed",
+    "session_status": "idle",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:13:37Z",
+    "note": "T1 waits on Dinis and the keeper"
+   },
+   "context": {
+    "used_tokens": 189821
+   },
+   "cost_usd": 3.27,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.qa@dinis",
+   "gen": 1,
+   "emoji": "🧪",
+   "kind": "agent",
+   "session": "session_015gaHdc2J1nZnbk9zBLXrzi",
+   "role": "QA reviews",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__QA",
+    "area": "site/factory/dinis-cruz/cl-8/crm-qa/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "9ea7fb2"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.qa.json",
+    "present": true,
+    "fingerprint": "sha256:fa33d82377c33bbc",
+    "signing_fingerprint": "sha256:12e45f26e1cfac18",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:08:21Z",
+    "note": null
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.researcher@dinis",
+   "gen": 1,
+   "emoji": "🔎",
+   "kind": "agent",
+   "session": "session_015gaHdekuPZEmMgxZjCDfUy",
+   "role": "Lead research, Black Hat follow-up",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Researcher",
+    "area": "site/factory/dinis-cruz/cl-8/crm-researcher/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "8ef5579"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.researcher.json",
+    "present": true,
+    "fingerprint": "sha256:a0c744482ec9cbee",
+    "signing_fingerprint": "sha256:20d053dc61aa8e12",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:13:37Z",
+    "note": "waiting for vault lw6wfak9"
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.ontologist@dinis",
+   "gen": 1,
+   "emoji": "🧬",
+   "kind": "agent",
+   "session": "session_015gaHddhCNBy6vdyMcxjDsg",
+   "role": "The CRM ontology",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Ontologist",
+    "area": "site/factory/dinis-cruz/cl-8/crm-ontologist/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "ontology",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "2dd84f1"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.ontologist.json",
+    "present": true,
+    "fingerprint": "sha256:3439333616bb4a4b",
+    "signing_fingerprint": "sha256:c5af6714962279d4",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟣",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:12:41Z",
+    "note": "onboarding"
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.librarian@dinis",
+   "gen": 1,
+   "emoji": "📚",
+   "kind": "agent",
+   "session": "session_015gaHdbAfWvh92VdSqCMxgd",
+   "role": "The follow-up catalogue",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Librarian",
+    "area": "site/factory/dinis-cruz/cl-8/crm-librarian/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json"
+    ],
+    "read_at": "bb3b8ab"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.librarian.json",
+    "present": true,
+    "fingerprint": "sha256:055b990458080455",
+    "signing_fingerprint": "sha256:c438e8cf13c8ec15",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟣",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:11:18Z",
+    "note": "onboarding"
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.designer@dinis",
+   "gen": 1,
+   "emoji": "🎨",
+   "kind": "agent",
+   "session": "session_015gaHdegq4rmUfQKWBBAd1j",
+   "role": "Infographics and custom materials",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Design",
+    "area": "site/factory/dinis-cruz/cl-8/crm-designer/",
+    "area_present": false,
+    "area_files": [],
+    "read_at": "9fdb3ea"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.designer.json",
+    "present": false
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟣",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:11:20Z",
+    "note": "onboarding"
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.outreach@dinis",
+   "gen": 1,
+   "emoji": "✉️",
+   "kind": "agent",
+   "session": "session_015gaHddvaGg6DX8nB7d4dQS",
+   "role": "Follow-up sequences, drafts only",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Outreach",
+    "area": "site/factory/dinis-cruz/cl-8/crm-outreach/",
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "sequence.md",
+     "setup.json"
+    ],
+    "read_at": "58f9cc2"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.outreach.json",
+    "present": true,
+    "fingerprint": "sha256:2d267bef1a8d6ba1",
+    "signing_fingerprint": "sha256:a50ef638aa737bac",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟣",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:11:22Z",
+    "note": "onboarding"
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  },
+  {
+   "id": "cl-8.crm.cell@dinis",
+   "gen": 1,
+   "emoji": "🧩",
+   "kind": "agent",
+   "session": "session_015gaHddsfu92d7TYtyPoMKy",
+   "role": "The cell's health and org chart (this file)",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+    "area": "site/factory/dinis-cruz/cl-8/crm-cell/",
+    "area_present": false,
+    "area_files": [],
+    "read_at": "0796c03"
+   },
+   "key": {
+    "file": "site/keys/cl-8.crm.cell.json",
+    "present": true,
+    "fingerprint": "sha256:abbf3f5ddb6e2a42",
+    "signing_fingerprint": "sha256:6a4375b54924ec5f",
+    "status": "active"
+   },
+   "parent": "cl-8.crm.conductor@dinis",
+   "model": "default",
+   "recycle_mark": 380000,
+   "state": {
+    "title_health": "🟢",
+    "bucket": "working",
+    "session_status": "running",
+    "connection": "connected",
+    "updated_at": "2026-12-10T15:16:23Z",
+    "note": "own session read at 15:11 UTC; key pushed 0796c03"
+   },
+   "context": {
+    "used_tokens": 0
+   },
+   "cost_usd": null,
+   "licence": {
+    "state": "none found"
+   }
+  }
+ ],
+ "previous": [
+  {
+   "id": "cl-8.crm.conductor@dinis",
+   "gen": 6,
+   "session": "session_015gaHdcgpWoA5qS4UHkGAHT",
+   "state": "archived (get_session), handed to gen 7 in d13e11d"
+  }
+ ]
+}

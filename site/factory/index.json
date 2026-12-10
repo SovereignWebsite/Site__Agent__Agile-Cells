@@ -16,6 +16,12 @@
           "account": "cl-4",
           "project": "Studio Workshop (account 4)",
           "path": "/factory/dinis-cruz/cl-4/workshop-delivery-manager/agent.json"
+        },
+        {
+          "agent": "cl-8.crm.cell@dinis",
+          "account": "cl-8",
+          "project": "CRM cell (cl-8): org chart and health",
+          "path": "/factory/dinis-cruz/cl-8/crm-cell/agent.json"
         }
       ]
     }

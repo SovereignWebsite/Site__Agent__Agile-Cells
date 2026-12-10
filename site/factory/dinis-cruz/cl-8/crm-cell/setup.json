@@ -1,0 +1,7 @@
+{
+ "agent": "cl-8.crm.cell@dinis",
+ "repositories": {"home": "SovereignWebsite/Site__Agent__Agile-Cells (dev, session source, push)", "read_only": ["SovereignWebsite/Site__Agent__Conductor", "SovereignWebsite/Site__Agent__Maestro", "SovereignWebsite/Site__Licences-To-Operate", "the cell agents' home repositories"]},
+ "vaults": "none (people data never comes here)",
+ "tools": {"signing": "tools/setup-signing.sh (repository root)", "collect": "node tools/collect.mjs cell.json <clones-dir>", "render": "node tools/render.mjs cell.json /factory/dinis-cruz/cl-8/crm-cell/", "check": "bash tools/check.sh (repository root) before every push"},
+ "paid_tools": "none"
+}

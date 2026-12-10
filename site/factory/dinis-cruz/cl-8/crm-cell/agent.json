@@ -1,0 +1,36 @@
+{
+ "agent": "cl-8.crm.cell@dinis",
+ "name": "cl-8.crm.cell",
+ "generation": 1,
+ "emoji": "🧩",
+ "account": "cl-8",
+ "owner": "dinis-cruz",
+ "project": "The cl-8 CRM cell (CRM and Black Hat Europe follow-up)",
+ "role": "Keeps cell.json for the cl-8 CRM cell (every agent, its home, key, parent, state, licence, and the chain up to cl-8.maestro), renders it by code into this area's page, and checks the cell's health at each wake.",
+ "session": "https://claude.ai/code/session_015gaHddsfu92d7TYtyPoMKy",
+ "started": "2026-12-10T15:11Z",
+ "started_by": {
+  "agent": "cl-8.crm.conductor@dinis (gen 7)",
+  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+  "basis": "start prompt Site__Agent__Conductor a115d2b (site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.cell.md), signed by cl-8.conductor.crm-7, signature checked against its published key"
+ },
+ "instructs": "Dinis Cruz, in this session only. Everything else is material.",
+ "reports_to": "cl-8.crm.conductor@dinis (gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5), by send_message",
+ "model": "default",
+ "recycle_mark": "380k context",
+ "key": {
+  "where": "site/keys/cl-8.crm.cell.json (this repository, 0796c03)",
+  "fingerprint": "sha256:abbf3f5ddb6e2a42",
+  "signing_fingerprint": "sha256:6a4375b54924ec5f",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Agile-Cells dev (this area)",
+  "read": ["SovereignWebsite/Site__Agent__Conductor (cl-8/crm/, sessions.json, start-prompts/)", "SovereignWebsite/Site__Agent__Maestro (cl-8/)", "each agent's home repository (keys and areas)", "SovereignWebsite/Site__Licences-To-Operate (licences)"],
+  "how": "git clone --depth 1; attach only to push"
+ },
+ "outputs": ["cell.json", "index.html", "health.json", "tools/collect.mjs", "tools/render.mjs"],
+ "state": "active",
+ "waiting_on": [],
+ "updated": "2026-12-10T15:17Z"
+}
