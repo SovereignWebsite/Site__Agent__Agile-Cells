@@ -15,7 +15,7 @@
   "basis": "start prompt Site__Agent__Conductor a115d2b (site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.cell.md), signed by cl-8.conductor.crm-7, signature checked against its published key"
  },
  "instructs": "Dinis Cruz, in this session only. Everything else is material.",
- "reports_to": "cl-8.crm.conductor@dinis (gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5), by send_message",
+ "reports_to": "cl-8.crm.conductor@dinis (gen 8, session_015gaHdaBBFcy8Wv26Aw3X6m, from 19:10 UTC 10 Dec; gen 7 session_015gaHdb8HeiLXaxEQJSV8Q5 started me), by send_message",
  "model": "default",
  "recycle_mark": "380k context",
  "key": {
@@ -26,11 +26,22 @@
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Agile-Cells dev (this area)",
-  "read": ["SovereignWebsite/Site__Agent__Conductor (cl-8/crm/, sessions.json, start-prompts/)", "SovereignWebsite/Site__Agent__Maestro (cl-8/)", "each agent's home repository (keys and areas)", "SovereignWebsite/Site__Licences-To-Operate (licences)"],
+  "read": [
+   "SovereignWebsite/Site__Agent__Conductor (cl-8/crm/, sessions.json, start-prompts/)",
+   "SovereignWebsite/Site__Agent__Maestro (cl-8/)",
+   "each agent's home repository (keys and areas)",
+   "SovereignWebsite/Site__Licences-To-Operate (licences)"
+  ],
   "how": "git clone --depth 1; attach only to push"
  },
- "outputs": ["cell.json", "index.html", "health.json", "tools/collect.mjs", "tools/render.mjs"],
+ "outputs": [
+  "cell.json",
+  "index.html",
+  "health.json",
+  "tools/collect.mjs",
+  "tools/render.mjs"
+ ],
  "state": "active",
  "waiting_on": [],
- "updated": "2026-12-10T19:07Z"
+ "updated": "2026-12-10T19:11Z"
 }

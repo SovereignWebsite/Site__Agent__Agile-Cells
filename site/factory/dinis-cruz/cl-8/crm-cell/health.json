@@ -2,7 +2,7 @@
  "cell": "cl-8.crm",
  "read": {
   "sessions": "list_sessions 19:04 UTC for every state; get_session 19:05 UTC for ux gen 2, llm-dev gen 3 and keeper; other context figures from get_session 15:13 to 15:16 UTC",
-  "repositories": "dev, shallow clones, 2026-12-10T19:05Z (Site__Agent__Maestro 9ffe5a4, Site__Agent__Conductor e895f63, Site__Agent__CRM 6cbfb4b, Site__Agent__UX 6561d69, Site__Agent__LLM f972d10, Site__Agent__Dev-iOS e76cb4d, Site__Agent__Security f7f4fee, Site__Agent__QA fbf2d25, Site__Agent__Researcher bbc7d71, Site__Agent__Ontologist 4ec6024, Site__Agent__Librarian 83de9b6, Site__Agent__Design a6b87fa, Site__Agent__Outreach 3f890f3, Site__Agent__Agile-Cells ca0d64a)",
+  "repositories": "dev, shallow clones, 2026-12-10T19:11Z (Site__Agent__Maestro 688e233, Site__Agent__Conductor 5538c95, Site__Agent__CRM 9f916c7, Site__Agent__UX 2bef6b5, Site__Agent__LLM 93f6431, Site__Agent__Dev-iOS dcabcc0, Site__Agent__Security f2e8d8f, Site__Agent__QA d40c43f, Site__Agent__Researcher 4d0a1a2, Site__Agent__Ontologist c3292e7, Site__Agent__Librarian 256d3b3, Site__Agent__Design 32533fe, Site__Agent__Outreach bc34712, Site__Agent__Agile-Cells 8336347)",
   "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent; issuer cannot publish yet",
   "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
   "sessions_at": "2026-12-10T19:05:00Z",

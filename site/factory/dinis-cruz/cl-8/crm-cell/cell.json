@@ -14,7 +14,7 @@
  },
  "read": {
   "sessions": "list_sessions 19:04 UTC for every state; get_session 19:05 UTC for ux gen 2, llm-dev gen 3 and keeper; other context figures from get_session 15:13 to 15:16 UTC",
-  "repositories": "dev, shallow clones, 2026-12-10T19:05Z (Site__Agent__Maestro 9ffe5a4, Site__Agent__Conductor e895f63, Site__Agent__CRM 6cbfb4b, Site__Agent__UX 6561d69, Site__Agent__LLM f972d10, Site__Agent__Dev-iOS e76cb4d, Site__Agent__Security f7f4fee, Site__Agent__QA fbf2d25, Site__Agent__Researcher bbc7d71, Site__Agent__Ontologist 4ec6024, Site__Agent__Librarian 83de9b6, Site__Agent__Design a6b87fa, Site__Agent__Outreach 3f890f3, Site__Agent__Agile-Cells ca0d64a)",
+  "repositories": "dev, shallow clones, 2026-12-10T19:11Z (Site__Agent__Maestro 688e233, Site__Agent__Conductor 5538c95, Site__Agent__CRM 9f916c7, Site__Agent__UX 2bef6b5, Site__Agent__LLM 93f6431, Site__Agent__Dev-iOS dcabcc0, Site__Agent__Security f2e8d8f, Site__Agent__QA d40c43f, Site__Agent__Researcher 4d0a1a2, Site__Agent__Ontologist c3292e7, Site__Agent__Librarian 256d3b3, Site__Agent__Design 32533fe, Site__Agent__Outreach bc34712, Site__Agent__Agile-Cells 8336347)",
   "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent; issuer cannot publish yet",
   "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
   "sessions_at": "2026-12-10T19:05:00Z",
@@ -78,7 +78,7 @@
      "status.json",
      "vault"
     ],
-    "read_at": "9ffe5a4"
+    "read_at": "688e233"
    },
    "key": {
     "file": "site/keys/cl-8.maestro-gen14.json",
@@ -123,10 +123,10 @@
   },
   {
    "id": "cl-8.crm.conductor@dinis",
-   "gen": 7,
+   "gen": 8,
    "emoji": "🧭",
    "kind": "conductor",
-   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "session": "session_015gaHdaBBFcy8Wv26Aw3X6m",
    "role": "Conductor of the CRM cell: starts and recycles its agents, reseals vault keys, sets the order",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -139,6 +139,7 @@
      "handover",
      "jml.json",
      "jml.txt",
+     "licence-round.md",
      "now.md",
      "restart.md",
      "role.md",
@@ -149,30 +150,30 @@
      "three-repositories.md",
      "workers.md"
     ],
-    "read_at": "e895f63"
+    "read_at": "5538c95"
    },
    "key": {
-    "file": "site/keys/cl-8.conductor.crm-7.json",
+    "file": "site/keys/cl-8.conductor.crm-8.json",
     "present": true,
-    "fingerprint": "sha256:3a4b75e643260c4e",
-    "signing_fingerprint": "sha256:504d966aeb9d548f",
+    "fingerprint": "sha256:6c02c1929d76c9b6",
+    "signing_fingerprint": "sha256:70d12ec31c8ffd41",
     "status": "active",
-    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
+    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m"
    },
    "parent": "cl-8.maestro@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
-    "title_health": "🟢",
-    "bucket": "completed",
-    "session_status": "idle",
+    "title_health": "🟣",
+    "bucket": "working",
+    "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T19:04:27Z",
-    "note": null
+    "updated_at": "2026-12-10T19:07:38Z",
+    "note": "onboarding; replaces gen 7 as parent"
    },
    "context": {
     "used_tokens": 0,
-    "read_at": "2026-12-10T15:16Z"
+    "read_at": "2026-12-10T19:11Z"
    },
    "cost_usd": null,
    "licence": {
@@ -217,7 +218,7 @@
      "vouch-gen3.json",
      "vouch-gen4.json"
     ],
-    "read_at": "6cbfb4b"
+    "read_at": "9f916c7"
    },
    "key": {
     "file": "site/keys/cl-8.crm.keeper-4.json",
@@ -283,7 +284,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "6cbfb4b"
+    "read_at": "9f916c7"
    },
    "key": {
     "file": "site/keys/cl-8.crm.vault-share-4.json",
@@ -348,7 +349,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "6cbfb4b"
+    "read_at": "9f916c7"
    },
    "key": {
     "file": "site/keys/cl-8.crm.email-3.json",
@@ -410,7 +411,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "6cbfb4b"
+    "read_at": "9f916c7"
    },
    "key": {
     "file": "site/keys/cl-8.crm.blackhat-eu.json",
@@ -473,7 +474,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "6561d69"
+    "read_at": "2bef6b5"
    },
    "key": {
     "file": "site/keys/cl-8.crm.ux.json",
@@ -530,7 +531,7 @@
     "area_files": [
      "llm-dev"
     ],
-    "read_at": "f972d10"
+    "read_at": "93f6431"
    },
    "key": {
     "file": "site/keys/cl-8.crm.llm-dev.json",
@@ -592,7 +593,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "e76cb4d"
+    "read_at": "dcabcc0"
    },
    "key": {
     "file": "site/keys/cl-8.crm.ios.json",
@@ -655,7 +656,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "f7f4fee"
+    "read_at": "f2e8d8f"
    },
    "key": {
     "file": "site/keys/cl-8.crm.security.json",
@@ -718,7 +719,7 @@
      "runs",
      "setup.json"
     ],
-    "read_at": "fbf2d25"
+    "read_at": "d40c43f"
    },
    "key": {
     "file": "site/keys/cl-8.crm.qa.json",
@@ -779,7 +780,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "bbc7d71"
+    "read_at": "4d0a1a2"
    },
    "key": {
     "file": "site/keys/cl-8.crm.researcher.json",
@@ -841,7 +842,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "4ec6024"
+    "read_at": "c3292e7"
    },
    "key": {
     "file": "site/keys/cl-8.crm.ontologist.json",
@@ -903,7 +904,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "83de9b6"
+    "read_at": "256d3b3"
    },
    "key": {
     "file": "site/keys/cl-8.crm.librarian.json",
@@ -965,7 +966,7 @@
      "setup.json",
      "templates"
     ],
-    "read_at": "a6b87fa"
+    "read_at": "32533fe"
    },
    "key": {
     "file": "site/keys/cl-8.crm.designer.json",
@@ -1027,7 +1028,7 @@
      "sequence.md",
      "setup.json"
     ],
-    "read_at": "3f890f3"
+    "read_at": "bc34712"
    },
    "key": {
     "file": "site/keys/cl-8.crm.outreach.json",
@@ -1088,12 +1089,13 @@
      "health.json",
      "index.html",
      "now.md",
+     "outbox",
      "restart.md",
      "role.md",
      "setup.json",
      "tools"
     ],
-    "read_at": "ca0d64a"
+    "read_at": "8336347"
    },
    "key": {
     "file": "site/keys/cl-8.crm.cell.json",
@@ -1161,6 +1163,12 @@
    "gen": 2,
    "session": "session_015gaHdbi9cJrnoUcsbn5Ca3",
    "state": "archived 16:18 UTC; closed 432,352 tokens, 17.13 USD (sessions.json)"
+  },
+  {
+   "id": "cl-8.crm.conductor@dinis",
+   "gen": 7,
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "state": "handed to gen 8; vouched gen 8's key in Site__Agent__Conductor e3c9199 (signature checked)"
   }
  ],
  "licence_round": {

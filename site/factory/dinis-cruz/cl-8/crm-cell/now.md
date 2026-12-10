@@ -8,6 +8,7 @@
 - 15:23 UTC: cl-8.jml gen 4 asked whether its per-agent `cell_map` block (Site__Agent__JML 8f2a5ac, cell-map-proposal.md) fits cell.json. Answered: use cell.json ids and cell.id, gen as a number, reports_to[0] equal to the parent, cell_json as repo plus path. Reading cell_map blocks into health.json waits on Dinis or the maestro confirming the proposal.
 - 19:05 UTC: conductor task (Dinis's three-repositories rule, Conductor 0b603e3): cell.json and the chart now show agent type, cell and project per agent, and the two cell repositories (Tool CRM, Black Hat EU). States refreshed (ux gen 2, llm-dev gen 3 recycles; keeper waiting on the go). New check: a key file naming another session is red. Members diff for both cells drafted, not pushed: it goes in only once cl-8.maestro agrees.
 - 19:07 UTC: cl-8.maestro ruled no cross-account pushes; the members diffs are in outbox/ (README there) for cl-8.maestro to relay to cl-4.maestro and b.maestro. I attach and push neither cell repository.
+- 19:11 UTC: parent is now cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m), checked: gen 7 vouched its key in Conductor e3c9199. setup.json, agent.json, role.md, restart.md and cell.json updated.
 - Next: re-read at each wake; tell the conductor what is off.
 
 ## Cost
