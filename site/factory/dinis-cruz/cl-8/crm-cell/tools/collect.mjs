@@ -35,6 +35,7 @@ for (const a of cell.agents) {
       a.key.fingerprint = j.fingerprint ?? null;
       a.key.signing_fingerprint = j.signing_fingerprint ?? null;
       a.key.status = j.status ?? null;
+      a.key.session = j.session ?? null;
     } catch { a.key.note = 'key file is not valid JSON'; }
   }
   a.home.read_at = heads[a.home.repo];

@@ -1,12 +1,13 @@
 {
  "cell": "cl-8.crm",
  "read": {
-  "sessions": "get_session, 2026-12-10 15:13 to 15:16 UTC",
-  "repositories": "dev, shallow clones, 2026-12-10T15:18Z (Site__Agent__Maestro 46e4708, Site__Agent__Conductor 85e8bbc, Site__Agent__CRM 6d4622d, Site__Agent__UX 30c5a49, Site__Agent__LLM 2735d0c, Site__Agent__Dev-iOS dd32aba, Site__Agent__Security 9d085e9, Site__Agent__QA 9ea7fb2, Site__Agent__Researcher d11f1c4, Site__Agent__Ontologist d3d94cf, Site__Agent__Librarian 21215cb, Site__Agent__Design 9f9ff7c, Site__Agent__Outreach c903164, Site__Agent__Agile-Cells 68f9d9c)",
+  "sessions": "list_sessions 19:04 UTC for every state; get_session 19:05 UTC for ux gen 2, llm-dev gen 3 and keeper; other context figures from get_session 15:13 to 15:16 UTC",
+  "repositories": "dev, shallow clones, 2026-12-10T19:05Z (Site__Agent__Maestro 9ffe5a4, Site__Agent__Conductor e895f63, Site__Agent__CRM 6cbfb4b, Site__Agent__UX 6561d69, Site__Agent__LLM f972d10, Site__Agent__Dev-iOS e76cb4d, Site__Agent__Security f7f4fee, Site__Agent__QA fbf2d25, Site__Agent__Researcher bbc7d71, Site__Agent__Ontologist 4ec6024, Site__Agent__Librarian 83de9b6, Site__Agent__Design a6b87fa, Site__Agent__Outreach 3f890f3, Site__Agent__Agile-Cells ca0d64a)",
   "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent; issuer cannot publish yet",
   "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
-  "sessions_at": "2026-12-10T15:16:00Z",
-  "vaults": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/sealed/README.md (names and forms only, no keys)"
+  "sessions_at": "2026-12-10T19:05:00Z",
+  "vaults": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/sealed/README.md (names and forms only, no keys)",
+  "three_repositories": "Site__Agent__Conductor 0b603e3 site/factory/dinis-cruz/cl-8/crm/three-repositories.md (signature checked); Dinis's rule 10 Dec 15:29:52Z, event c8eefa9f, in cl-8.jml's session, as quoted there"
  },
  "rules": {
   "stale_hours": 48,
@@ -14,10 +15,15 @@
  },
  "counts": {
   "bad": 0,
-  "warn": 6,
-  "info": 11
+  "warn": 4,
+  "info": 14
  },
  "findings": [
+  {
+   "agent": "cl-8.crm.keeper@dinis",
+   "severity": "warn",
+   "what": "waiting: 60-patch queue checked, nothing landed; waits on the conductor's go or a signed cl-8.decisions record after T1"
+  },
   {
    "agent": "cl-8.crm.vault-share@dinis",
    "severity": "warn",
@@ -29,21 +35,6 @@
    "what": "stale: no activity since 2026-12-05 12:25 UTC"
   },
   {
-   "agent": "cl-8.crm.blackhat-eu@dinis",
-   "severity": "warn",
-   "what": "waiting: on Dinis's lane yes; vaults lw6wfak9 and iyrukqrv to be sealed to it"
-  },
-  {
-   "agent": "cl-8.crm.ios@dinis",
-   "severity": "warn",
-   "what": "waiting: asks which CRM app build is current"
-  },
-  {
-   "agent": "cl-8.crm.designer@dinis",
-   "severity": "warn",
-   "what": "no area at Site__Agent__Design site/factory/dinis-cruz/cl-8/crm-designer/"
-  },
-  {
    "agent": "cl-8.crm",
    "severity": "warn",
    "what": "17 of 17 agents hold no Licence to Operate (SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent; issuer cannot publish yet)"
@@ -52,6 +43,11 @@
    "agent": "cl-8.crm.conductor@dinis",
    "severity": "info",
    "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm.keeper@dinis",
+   "severity": "info",
+   "what": "session disconnected (its container is reclaimed; it wakes on a message)"
   },
   {
    "agent": "cl-8.crm.vault-share@dinis",
@@ -66,7 +62,7 @@
   {
    "agent": "cl-8.crm.llm-dev@dinis",
    "severity": "info",
-   "what": "context reads 0: unknown, ask for a read"
+   "what": "session disconnected (its container is reclaimed; it wakes on a message)"
   },
   {
    "agent": "cl-8.crm.qa@dinis",
@@ -102,6 +98,16 @@
    "agent": "cl-8.crm.cell@dinis",
    "severity": "info",
    "what": "context reads 0: unknown, ask for a read"
+  },
+  {
+   "agent": "cl-8.crm",
+   "severity": "info",
+   "what": "11 of our agents are not yet members in AgileCell__Tool__CRM cell.json: cl-8.crm.conductor, cl-8.crm.keeper, cl-8.crm.vault-share, cl-8.crm.email, cl-8.crm.ux, cl-8.crm.llm-dev, cl-8.crm.ios, cl-8.crm.security, cl-8.crm.qa, cl-8.crm.ontologist, cl-8.crm.cell"
+  },
+  {
+   "agent": "cl-8.crm",
+   "severity": "info",
+   "what": "5 of our agents are not yet members in AgileCell__Event__BlackHat-EU-2026 cell.json: cl-8.crm.blackhat-eu, cl-8.crm.researcher, cl-8.crm.librarian, cl-8.crm.designer, cl-8.crm.outreach"
   }
  ]
 }

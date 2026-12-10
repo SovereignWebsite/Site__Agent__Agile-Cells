@@ -32,5 +32,5 @@
  "outputs": ["cell.json", "index.html", "health.json", "tools/collect.mjs", "tools/render.mjs"],
  "state": "active",
  "waiting_on": [],
- "updated": "2026-12-10T15:17Z"
+ "updated": "2026-12-10T19:05Z"
 }

@@ -28,6 +28,7 @@ for (const a of cell.agents) {
   const s = a.state || {};
   if (['archived', 'missing'].includes(s.session_status)) flag(a, 'bad', `session ${s.session_status}`);
   if (a.key?.present === false) flag(a, 'bad', `no key at ${a.home.repo.split('/').pop()} ${a.key.file}`);
+  if (a.key?.session && !a.key.session.endsWith(a.session)) flag(a, 'bad', `key file names another session (${a.key.session.split('/').pop()})`);
   if (a.home?.area_present === false) flag(a, 'warn', `no area at ${a.home.repo.split('/').pop()} ${a.home.area}`);
   if (s.session_status === 'idle' && s.updated_at && readAt - Date.parse(s.updated_at) > rules.stale_hours * 3600e3)
     flag(a, 'warn', `stale: no activity since ${s.updated_at.slice(0, 16).replace('T', ' ')} UTC`);
@@ -39,6 +40,7 @@ for (const a of cell.agents) {
   if (s.connection === 'disconnected') flag(a, 'info', 'session disconnected (its container is reclaimed; it wakes on a message)');
 }
 const unlicensed = cell.agents.filter((a) => !a.licence || /^none/.test(a.licence.state || ''));
+for (const r of Object.keys(cell.cells || {})) { const out = cell.agents.filter((a) => a.repositories?.cell === r && a.repositories.in_cell_json === false); if (out.length) findings.push({ agent: cell.cell.id, severity: 'info', what: `${out.length} of our agents are not yet members in ${r.split('/').pop()} cell.json: ${out.map((a) => short(a.id)).join(', ')}` }); }
 if (unlicensed.length) findings.push({ agent: cell.cell.id, severity: 'warn', what: `${unlicensed.length} of ${cell.agents.length} agents hold no Licence to Operate (${cell.read.licences || 'licences not read'})` });
 const order = { bad: 0, warn: 1, info: 2 };
 findings.sort((x, y) => order[x.severity] - order[y.severity]);
@@ -70,23 +72,24 @@ const edges = cell.agents.filter((a) => a.parent && pos[a.parent] && pos[a.id]).
   if (ym > first + 1) return `<path class="edge" d="M${x1} ${y1} V${first} H8 V${ym} H${x2} V${y2}"/>`;
   return `<path class="edge" d="M${x1} ${y1} V${ym} H${x2} V${y2}"/>`;
 });
+const cellLabel = (a) => (a.repositories?.cell ? (cell.cells?.[a.repositories.cell]?.label || a.repositories.cell.split('/').pop()) : '');
 const node = (a) => {
   const { x, y } = pos[a.id]; const lv = level[a.id];
   const label = `${short(a.id)}, gen ${a.gen}: ${a.role}. Health ${lv}. Open its area.`;
   const body = `<rect class="node ${lv}" x="${x}" y="${y}" width="${W}" height="${H}" rx="10"/>`
     + `<circle class="dot ${lv}" cx="${x + W - 14}" cy="${y + 14}" r="6"/>`
     + `<text x="${x + 10}" y="${y + 22}" class="t1">${esc(a.emoji || '')} ${esc(short(a.id).replace(/^cl-8\.(crm\.)?/, ''))}</text>`
-    + `<text x="${x + 10}" y="${y + 40}" class="t2">gen ${a.gen} · ${esc(a.state?.title_health || '')} ${esc(a.state?.bucket || '')}</text>`
+    + `<text x="${x + 10}" y="${y + 40}" class="t2">gen ${a.gen} · ${esc(a.state?.title_health || '')} ${esc(a.state?.bucket || '')}${cellLabel(a) ? ` · ${esc(cellLabel(a))}` : ''}</text>`
     + `<text x="${x + 10}" y="${y + 56}" class="t2">ctx ${k(a.context?.used_tokens || null)}${a.recycle_mark ? ` / ${k(a.recycle_mark)}` : ' (compacts)'}</text>`;
   return a.home?.area_present ? `<a href="${esc(areaUrl(a))}" aria-label="${esc(label)}">${body}</a>` : `<g aria-label="${esc(label)} No area yet." role="group">${body}</g>`;
 };
 const svg = `<svg class="chart" viewBox="0 0 ${width} ${height}" role="group" aria-label="Org chart of ${esc(cell.cell.name)}: the maestro, the conductor and ${kids.length} agents">${edges.join('')}${cell.agents.filter((a) => pos[a.id]).map(node).join('')}</svg>`;
 
 const row = (a) => `<tr><td>${esc(a.emoji || '')} ${a.home?.area_present ? `<a href="${esc(areaUrl(a))}">${esc(a.id)}</a>` : esc(a.id)}</td><td>${a.gen}</td><td>${esc(a.role)}</td>`
-  + `<td><code>${esc(a.session)}</code></td><td>${esc(a.parent ? short(a.parent) : 'Dinis Cruz')}</td><td>${esc(a.home.repo.split('/').pop())}</td>`
+  + `<td><code>${esc(a.session)}</code></td><td>${esc(a.parent ? short(a.parent) : 'Dinis Cruz')}</td><td>${esc(a.home.repo.split('/').pop())}<br>${esc(a.repositories?.cell ? a.repositories.cell.split('/').pop() : 'no cell')}<br>${esc(a.repositories?.project ? a.repositories.project.replace(/^SovereignWebsite\//, '') : 'no project')}</td>`
   + `<td>${a.key?.present ? `<code>${esc(a.key.signing_fingerprint || 'present')}</code>` : 'missing'}</td>`
   + `<td>${esc(a.model)}</td><td>${esc([a.state?.title_health, a.state?.bucket, a.state?.connection].filter(Boolean).join(' '))}<br><small>${esc((a.state?.updated_at || '').slice(0, 16).replace('T', ' '))} UTC</small></td>`
-  + `<td>${k(a.context?.used_tokens || null)}${a.recycle_mark ? ` / ${k(a.recycle_mark)}` : ''}</td><td>${a.cost_usd == null ? 'unknown' : `${a.cost_usd.toFixed(2)} USD`}</td>`
+  + `<td>${k(a.context?.used_tokens || null)}${a.recycle_mark ? ` / ${k(a.recycle_mark)}` : ''}${a.context?.read_at ? `<br><small>read ${esc(a.context.read_at.slice(11, 16))} UTC</small>` : ''}</td><td>${a.cost_usd == null ? 'unknown' : `${a.cost_usd.toFixed(2)} USD`}</td>`
   + `<td>${esc(a.vaults || 'unknown')}</td><td>${esc(a.licence?.state || 'unknown')}</td><td><span class="pill ${level[a.id]}">${level[a.id]}</span></td></tr>`;
 const issue = (f) => `<li class="${f.severity}"><span class="pill ${f.severity}">${f.severity}</span> <strong>${esc(short(f.agent))}</strong>: ${esc(f.what)}</li>`;
 
@@ -131,12 +134,13 @@ const html = `<!doctype html>
 <p>From the maestro down: each box is an agent, linked to its area when the area exists. The dot is its health: green fine, amber something to look at, red something wrong.</p>
 <div class="scroll">${svg}</div>
 ${cell.licence_round ? `<h2>Licence to Operate</h2><p>Issuer: ${esc(cell.licence_round.issuer)}. Reviewers for every agent here: ${cell.licence_round.reviewers.map(esc).join(', ')}. State: ${esc(cell.licence_round.state)}.</p>` : ''}
+${cell.cells ? `<h2>Cells</h2><p>Every agent works in three repositories: its agent type, its cell and its project. This cell's agents sit in these cell repositories (box label in brackets):</p><ul>${Object.entries(cell.cells).map(([r, c]) => `<li><a href="https://github.com/${esc(r)}">${esc(r.split('/').pop())}</a> (${esc(c.label)}): lead ${esc(c.lead)}, maintainer ${esc(c.maintainer)}, ${esc(c.status)}; ${cell.agents.filter((a) => a.repositories?.cell === r).length} of our agents</li>`).join('')}</ul>` : ''}
 <h2>What is off</h2>
 <ul class="issues">${findings.map(issue).join('')}</ul>
 <h2>Every agent</h2>
 <div class="scroll"><table>
 <caption>Agents of the ${esc(cell.cell.name)}, maestro first</caption>
-<thead><tr><th scope="col">Agent</th><th scope="col">Gen</th><th scope="col">Role</th><th scope="col">Session</th><th scope="col">Parent</th><th scope="col">Home</th><th scope="col">Signing key</th><th scope="col">Model</th><th scope="col">State</th><th scope="col">Context</th><th scope="col">Cost</th><th scope="col">Vaults</th><th scope="col">Licence</th><th scope="col">Health</th></tr></thead>
+<thead><tr><th scope="col">Agent</th><th scope="col">Gen</th><th scope="col">Role</th><th scope="col">Session</th><th scope="col">Parent</th><th scope="col">Repositories: type, cell, project</th><th scope="col">Signing key</th><th scope="col">Model</th><th scope="col">State</th><th scope="col">Context</th><th scope="col">Cost</th><th scope="col">Vaults</th><th scope="col">Licence</th><th scope="col">Health</th></tr></thead>
 <tbody>${[top, mid, ...kids].filter(Boolean).map(row).join('')}</tbody>
 </table></div>
 ${(cell.previous || []).length ? `<h2>Earlier generations</h2><ul>${cell.previous.map((p) => `<li>${esc(short(p.id))} gen ${p.gen} (<code>${esc(p.session)}</code>): ${esc(p.state)}</li>`).join('')}</ul>` : ''}

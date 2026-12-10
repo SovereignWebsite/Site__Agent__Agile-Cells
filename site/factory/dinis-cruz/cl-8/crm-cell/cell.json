@@ -13,12 +13,13 @@
   "site": "https://agile-cells.agents.sovereignweb.site"
  },
  "read": {
-  "sessions": "get_session, 2026-12-10 15:13 to 15:16 UTC",
-  "repositories": "dev, shallow clones, 2026-12-10T15:18Z (Site__Agent__Maestro 46e4708, Site__Agent__Conductor 85e8bbc, Site__Agent__CRM 6d4622d, Site__Agent__UX 30c5a49, Site__Agent__LLM 2735d0c, Site__Agent__Dev-iOS dd32aba, Site__Agent__Security 9d085e9, Site__Agent__QA 9ea7fb2, Site__Agent__Researcher d11f1c4, Site__Agent__Ontologist d3d94cf, Site__Agent__Librarian 21215cb, Site__Agent__Design 9f9ff7c, Site__Agent__Outreach c903164, Site__Agent__Agile-Cells 68f9d9c)",
+  "sessions": "list_sessions 19:04 UTC for every state; get_session 19:05 UTC for ux gen 2, llm-dev gen 3 and keeper; other context figures from get_session 15:13 to 15:16 UTC",
+  "repositories": "dev, shallow clones, 2026-12-10T19:05Z (Site__Agent__Maestro 9ffe5a4, Site__Agent__Conductor e895f63, Site__Agent__CRM 6cbfb4b, Site__Agent__UX 6561d69, Site__Agent__LLM f972d10, Site__Agent__Dev-iOS e76cb4d, Site__Agent__Security f7f4fee, Site__Agent__QA fbf2d25, Site__Agent__Researcher bbc7d71, Site__Agent__Ontologist 4ec6024, Site__Agent__Librarian 83de9b6, Site__Agent__Design a6b87fa, Site__Agent__Outreach 3f890f3, Site__Agent__Agile-Cells ca0d64a)",
   "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent; issuer cannot publish yet",
   "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
-  "sessions_at": "2026-12-10T15:16:00Z",
-  "vaults": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/sealed/README.md (names and forms only, no keys)"
+  "sessions_at": "2026-12-10T19:05:00Z",
+  "vaults": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/sealed/README.md (names and forms only, no keys)",
+  "three_repositories": "Site__Agent__Conductor 0b603e3 site/factory/dinis-cruz/cl-8/crm/three-repositories.md (signature checked); Dinis's rule 10 Dec 15:29:52Z, event c8eefa9f, in cl-8.jml's session, as quoted there"
  },
  "health_rules": {
   "stale_hours": 48,
@@ -77,28 +78,30 @@
      "status.json",
      "vault"
     ],
-    "read_at": "46e4708"
+    "read_at": "9ffe5a4"
    },
    "key": {
     "file": "site/keys/cl-8.maestro-gen14.json",
     "present": true,
     "fingerprint": "sha256:acfd1435b6bc4343",
     "signing_fingerprint": "sha256:c5745d8700e53022",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
    },
    "parent": null,
    "model": "default",
    "recycle_mark": 700000,
    "state": {
     "title_health": "🟢",
-    "bucket": "review_ready",
-    "session_status": "idle",
+    "bucket": "working",
+    "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:13:30Z",
+    "updated_at": "2026-12-10T19:04:05Z",
     "note": "get_session: unpushed_work true"
    },
    "context": {
-    "used_tokens": 319827
+    "used_tokens": 319827,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": 15.34,
    "licence": {
@@ -110,7 +113,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Maestro",
+    "cell": null,
+    "project": null,
+    "note": "account-wide; not in the three-repositories map"
+   }
   },
   {
    "id": "cl-8.crm.conductor@dinis",
@@ -137,30 +146,33 @@
      "sessions.json",
      "setup.json",
      "start-prompts",
+     "three-repositories.md",
      "workers.md"
     ],
-    "read_at": "85e8bbc"
+    "read_at": "e895f63"
    },
    "key": {
     "file": "site/keys/cl-8.conductor.crm-7.json",
     "present": true,
     "fingerprint": "sha256:3a4b75e643260c4e",
     "signing_fingerprint": "sha256:504d966aeb9d548f",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
    },
    "parent": "cl-8.maestro@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
     "title_health": "🟢",
-    "bucket": "working",
-    "session_status": "running",
+    "bucket": "completed",
+    "session_status": "idle",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:13:27Z",
+    "updated_at": "2026-12-10T19:04:27Z",
     "note": null
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 0,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": null,
    "licence": {
@@ -172,7 +184,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "lw6wfak9, iyrukqrv (sealed to it by cl-8.maestro gen 14)"
+   "vaults": "lw6wfak9, iyrukqrv (sealed to it by cl-8.maestro gen 14)",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Conductor",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.keeper@dinis",
@@ -199,30 +217,32 @@
      "vouch-gen3.json",
      "vouch-gen4.json"
     ],
-    "read_at": "6d4622d"
+    "read_at": "6cbfb4b"
    },
    "key": {
     "file": "site/keys/cl-8.crm.keeper-4.json",
     "present": true,
     "fingerprint": "sha256:438d95e6b2c3649b",
     "signing_fingerprint": "sha256:2f55a6f1844cb2f9",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdbu7APNtd5gNLgg298"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
     "title_health": "🟢",
-    "bucket": "working",
-    "session_status": "running",
-    "connection": "connected",
-    "updated_at": "2026-12-10T15:13:16Z",
-    "note": "started by conductor gen 6 (archived); now under gen 7"
+    "bucket": "blocked",
+    "session_status": "idle",
+    "connection": "disconnected",
+    "updated_at": "2026-12-10T16:32:52Z",
+    "note": "60-patch queue checked, nothing landed; waits on the conductor's go or a signed cl-8.decisions record after T1"
    },
    "context": {
-    "used_tokens": 164160
+    "used_tokens": 183223,
+    "read_at": "2026-12-10T19:05Z"
    },
-   "cost_usd": 2.69,
+   "cost_usd": 5,
    "licence": {
     "state": "none yet",
     "reviewers": [
@@ -232,7 +252,14 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__CRM",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false,
+    "note": "no type repository of its own, per the survey"
+   }
   },
   {
    "id": "cl-8.crm.vault-share@dinis",
@@ -256,14 +283,15 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "6d4622d"
+    "read_at": "6cbfb4b"
    },
    "key": {
     "file": "site/keys/cl-8.crm.vault-share-4.json",
     "present": true,
     "fingerprint": "sha256:ae6004754f024013",
     "signing_fingerprint": "sha256:c95b610fcb4491ae",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdd3vGf4LfPafmcgrhr"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
@@ -277,7 +305,8 @@
     "note": "started by conductor gen 6 (archived); idle since 5 Dec"
    },
    "context": {
-    "used_tokens": 148489
+    "used_tokens": 148489,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": 2.21,
    "licence": {
@@ -289,7 +318,14 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__CRM",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false,
+    "note": "no type repository of its own, per the survey"
+   }
   },
   {
    "id": "cl-8.crm.email@dinis",
@@ -312,14 +348,15 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "6d4622d"
+    "read_at": "6cbfb4b"
    },
    "key": {
     "file": "site/keys/cl-8.crm.email-3.json",
     "present": true,
     "fingerprint": "sha256:06795a798a74e083",
     "signing_fingerprint": "sha256:4568e28bf3d0217d",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdbqV8AZt1aL4eFHUZU"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
@@ -333,7 +370,8 @@
     "note": "started by conductor gen 6 (archived); idle since 5 Dec"
    },
    "context": {
-    "used_tokens": 187848
+    "used_tokens": 187848,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": 4.28,
    "licence": {
@@ -345,7 +383,14 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__CRM",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false,
+    "note": "no type repository of its own, per the survey"
+   }
   },
   {
    "id": "cl-8.crm.blackhat-eu@dinis",
@@ -365,28 +410,30 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "6d4622d"
+    "read_at": "6cbfb4b"
    },
    "key": {
     "file": "site/keys/cl-8.crm.blackhat-eu.json",
     "present": true,
     "fingerprint": "sha256:0f72dde09a8b8c4f",
     "signing_fingerprint": "sha256:90fe930d969da135",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdd7nhGWd2Ub11t4N54"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "lighter",
    "recycle_mark": null,
    "state": {
     "title_health": "🟡",
-    "bucket": "blocked",
-    "session_status": "idle",
+    "bucket": "working",
+    "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:12:56Z",
-    "note": "on Dinis's lane yes; vaults lw6wfak9 and iyrukqrv to be sealed to it"
+    "updated_at": "2026-12-10T19:03:57Z",
+    "note": "title: waiting on Dinis for my lane yes"
    },
    "context": {
-    "used_tokens": 175293
+    "used_tokens": 175293,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": 1.28,
    "licence": {
@@ -398,14 +445,20 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "lw6wfak9 full, iyrukqrv full (sealed 15:13 UTC)"
+   "vaults": "lw6wfak9 full, iyrukqrv full (sealed 15:13 UTC)",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__CRM",
+    "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+    "project": "SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation (per the survey) and vault lw6wfak9",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.ux@dinis",
-   "gen": 1,
+   "gen": 2,
    "emoji": "🪄",
    "kind": "agent",
-   "session": "session_015gaHdcP8dzbvnoFoNFM8EE",
+   "session": "session_015gaHdaU41jneuNaMQrTutd",
    "role": "The CRM web pages",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__UX",
@@ -413,20 +466,22 @@
     "area_present": true,
     "area_files": [
      "2026-12-10__black-hat-pages-shape.md",
+     "2026-12-10__r39-1-walk.md",
      "agent.json",
      "now.md",
      "restart.md",
      "role.md",
      "setup.json"
     ],
-    "read_at": "30c5a49"
+    "read_at": "6561d69"
    },
    "key": {
     "file": "site/keys/cl-8.crm.ux.json",
     "present": true,
-    "fingerprint": "sha256:c847962a56541dae",
-    "signing_fingerprint": "sha256:6fd2bae773ae513a",
-    "status": "active"
+    "fingerprint": "sha256:3ec097bd2d6c9020",
+    "signing_fingerprint": "sha256:f70bf3d17ee775d8",
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdaU41jneuNaMQrTutd"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
@@ -436,13 +491,14 @@
     "bucket": "working",
     "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:13:26Z",
-    "note": null
+    "updated_at": "2026-12-10T19:03:57Z",
+    "note": "title: waiting on qa for R39-2, 0b, 0c walks"
    },
    "context": {
-    "used_tokens": 194816
+    "used_tokens": 208678,
+    "read_at": "2026-12-10T19:05Z"
    },
-   "cost_usd": 3.19,
+   "cost_usd": 4.3,
    "licence": {
     "state": "none yet",
     "reviewers": [
@@ -452,14 +508,20 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__UX",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.llm-dev@dinis",
-   "gen": 1,
+   "gen": 3,
    "emoji": "🔧",
    "kind": "agent",
-   "session": "session_015gaHdaycG3HMGKV9kkMpvM",
+   "session": "session_015gaHdboJufSDNvFxhJ8keK",
    "role": "The read-only data link (patches for Site__Tool__CRM)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__LLM",
@@ -468,30 +530,32 @@
     "area_files": [
      "llm-dev"
     ],
-    "read_at": "2735d0c"
+    "read_at": "f972d10"
    },
    "key": {
     "file": "site/keys/cl-8.crm.llm-dev.json",
     "present": true,
-    "fingerprint": "sha256:f40626ac57bd0b55",
-    "signing_fingerprint": "sha256:be823e2111794ef2",
-    "status": "active"
+    "fingerprint": "sha256:94941385f996b9de",
+    "signing_fingerprint": "sha256:16bdaa9f7257160a",
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
-    "title_health": "🟢",
-    "bucket": "working",
-    "session_status": "running",
-    "connection": "connected",
-    "updated_at": "2026-12-10T15:13:27Z",
-    "note": "R39 build waits on the conductor's go; its files sit in cl-8/crm/llm-dev/"
+    "title_health": "🟢 ♻️",
+    "bucket": "completed",
+    "session_status": "idle",
+    "connection": "disconnected",
+    "updated_at": "2026-12-10T16:32:26Z",
+    "note": "handing over; gen 4 only when T1 and R39-0e come (sessions.json)"
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 223430,
+    "read_at": "2026-12-10T19:05Z"
    },
-   "cost_usd": null,
+   "cost_usd": 5.17,
    "licence": {
     "state": "none yet",
     "reviewers": [
@@ -501,7 +565,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__LLM",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.ios@dinis",
@@ -515,34 +585,37 @@
     "area": "site/factory/dinis-cruz/cl-8/crm-ios/",
     "area_present": true,
     "area_files": [
+     "2026-12-10__plan-debrief-screen.md",
      "agent.json",
      "now.md",
      "restart.md",
      "role.md",
      "setup.json"
     ],
-    "read_at": "dd32aba"
+    "read_at": "e76cb4d"
    },
    "key": {
     "file": "site/keys/cl-8.crm.ios.json",
     "present": true,
     "fingerprint": "sha256:695486d6b61afe75",
     "signing_fingerprint": "sha256:4b69c827d784aa3b",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHddMqnPVQsUs91NeEir"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
     "title_health": "🟡",
-    "bucket": "blocked",
-    "session_status": "idle",
+    "bucket": "working",
+    "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:12:09Z",
-    "note": "asks which CRM app build is current"
+    "updated_at": "2026-12-10T19:03:58Z",
+    "note": "title: which CRM app build is current?"
    },
    "context": {
-    "used_tokens": 164933
+    "used_tokens": 164933,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": 2.24,
    "licence": {
@@ -554,7 +627,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Dev-iOS",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "the CRM app source named in its area",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.security@dinis",
@@ -576,28 +655,30 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "9d085e9"
+    "read_at": "f7f4fee"
    },
    "key": {
     "file": "site/keys/cl-8.crm.security.json",
     "present": true,
     "fingerprint": "sha256:ad18d92fa45b5b7f",
     "signing_fingerprint": "sha256:aa9a2af34327ab4f",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
     "title_health": "🟢",
-    "bucket": "completed",
-    "session_status": "idle",
+    "bucket": "working",
+    "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:13:37Z",
-    "note": "T1 waits on Dinis and the keeper"
+    "updated_at": "2026-12-10T19:03:58Z",
+    "note": "title: T1 sent, waiting for the fix"
    },
    "context": {
-    "used_tokens": 189821
+    "used_tokens": 189821,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": 3.27,
    "licence": {
@@ -609,7 +690,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Security",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.qa@dinis",
@@ -624,19 +711,22 @@
     "area_present": true,
     "area_files": [
      "agent.json",
+     "nfr",
      "now.md",
      "restart.md",
      "role.md",
+     "runs",
      "setup.json"
     ],
-    "read_at": "9ea7fb2"
+    "read_at": "fbf2d25"
    },
    "key": {
     "file": "site/keys/cl-8.crm.qa.json",
     "present": true,
     "fingerprint": "sha256:fa33d82377c33bbc",
     "signing_fingerprint": "sha256:12e45f26e1cfac18",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdc2J1nZnbk9zBLXrzi"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
@@ -646,11 +736,12 @@
     "bucket": "working",
     "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:08:21Z",
-    "note": null
+    "updated_at": "2026-12-10T19:03:59Z",
+    "note": "title: R38 and R39 QA PASS for landing"
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 0,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": null,
    "licence": {
@@ -662,7 +753,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__QA",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.researcher@dinis",
@@ -682,14 +779,15 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "d11f1c4"
+    "read_at": "bbc7d71"
    },
    "key": {
     "file": "site/keys/cl-8.crm.researcher.json",
     "present": true,
     "fingerprint": "sha256:a0c744482ec9cbee",
     "signing_fingerprint": "sha256:20d053dc61aa8e12",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdekuPZEmMgxZjCDfUy"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
@@ -699,11 +797,12 @@
     "bucket": "working",
     "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:13:37Z",
-    "note": "waiting for vault lw6wfak9"
+    "updated_at": "2026-12-10T19:03:59Z",
+    "note": "title: day 3 first pass done, waiting on split and write yes"
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 0,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": null,
    "licence": {
@@ -715,7 +814,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Researcher",
+    "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+    "project": "vault lw6wfak9 (follow-up)",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.ontologist@dinis",
@@ -736,28 +841,30 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "d3d94cf"
+    "read_at": "4ec6024"
    },
    "key": {
     "file": "site/keys/cl-8.crm.ontologist.json",
     "present": true,
     "fingerprint": "sha256:3439333616bb4a4b",
     "signing_fingerprint": "sha256:c5af6714962279d4",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHddhCNBy6vdyMcxjDsg"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
-    "title_health": "🟣",
-    "bucket": "working",
-    "session_status": "running",
+    "title_health": "🟢",
+    "bucket": "completed",
+    "session_status": "idle",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:12:41Z",
-    "note": "onboarding"
+    "updated_at": "2026-12-10T19:04:25Z",
+    "note": "title: ontology 0.4.3"
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 0,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": null,
    "licence": {
@@ -769,7 +876,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Ontologist",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM (record shapes)",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.librarian@dinis",
@@ -790,28 +903,30 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "21215cb"
+    "read_at": "83de9b6"
    },
    "key": {
     "file": "site/keys/cl-8.crm.librarian.json",
     "present": true,
     "fingerprint": "sha256:055b990458080455",
     "signing_fingerprint": "sha256:c438e8cf13c8ec15",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
-    "title_health": "🟣",
+    "title_health": "🟢",
     "bucket": "working",
     "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:11:18Z",
-    "note": "onboarding"
+    "updated_at": "2026-12-10T19:04:00Z",
+    "note": "title: first catalogue built; waiting on vault-write yes"
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 0,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": null,
    "licence": {
@@ -823,7 +938,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Librarian",
+    "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+    "project": "vault lw6wfak9 (catalogue)",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.designer@dinis",
@@ -835,30 +956,39 @@
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Design",
     "area": "site/factory/dinis-cruz/cl-8/crm-designer/",
-    "area_present": false,
-    "area_files": [],
-    "read_at": "9f9ff7c"
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json",
+     "templates"
+    ],
+    "read_at": "a6b87fa"
    },
    "key": {
     "file": "site/keys/cl-8.crm.designer.json",
     "present": true,
     "fingerprint": "sha256:9075aec5e16e85ac",
     "signing_fingerprint": "sha256:036a3ad21811b545",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHdegq4rmUfQKWBBAd1j"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
-    "title_health": "🟣",
+    "title_health": "🟡",
     "bucket": "working",
     "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:11:20Z",
-    "note": "onboarding"
+    "updated_at": "2026-12-10T19:04:00Z",
+    "note": "title: template set ready for Dinis"
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 0,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": null,
    "licence": {
@@ -870,7 +1000,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "lw6wfak9 read only (sealed 15:18 UTC)"
+   "vaults": "lw6wfak9 read only (sealed 15:18 UTC)",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Design",
+    "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+    "project": "vault lw6wfak9 (materials)",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.outreach@dinis",
@@ -891,28 +1027,30 @@
      "sequence.md",
      "setup.json"
     ],
-    "read_at": "c903164"
+    "read_at": "3f890f3"
    },
    "key": {
     "file": "site/keys/cl-8.crm.outreach.json",
     "present": true,
     "fingerprint": "sha256:2d267bef1a8d6ba1",
     "signing_fingerprint": "sha256:a50ef638aa737bac",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHddvaGg6DX8nB7d4dQS"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
    "recycle_mark": 380000,
    "state": {
-    "title_health": "🟣",
+    "title_health": "🟡",
     "bucket": "working",
     "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:11:22Z",
-    "note": "onboarding"
+    "updated_at": "2026-12-10T19:04:01Z",
+    "note": "title: day 3 sequences ready; questions for Dinis"
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 0,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": null,
    "licence": {
@@ -924,7 +1062,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Outreach",
+    "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+    "project": "vault lw6wfak9 (sequences)",
+    "in_cell_json": false
+   }
   },
   {
    "id": "cl-8.crm.cell@dinis",
@@ -949,14 +1093,15 @@
      "setup.json",
      "tools"
     ],
-    "read_at": "68f9d9c"
+    "read_at": "ca0d64a"
    },
    "key": {
     "file": "site/keys/cl-8.crm.cell.json",
     "present": true,
     "fingerprint": "sha256:abbf3f5ddb6e2a42",
     "signing_fingerprint": "sha256:6a4375b54924ec5f",
-    "status": "active"
+    "status": "active",
+    "session": "https://claude.ai/code/session_015gaHddsfu92d7TYtyPoMKy"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
@@ -966,11 +1111,12 @@
     "bucket": "working",
     "session_status": "running",
     "connection": "connected",
-    "updated_at": "2026-12-10T15:16:23Z",
-    "note": "own session read at 15:11 UTC; key pushed 0796c03"
+    "updated_at": "2026-12-10T19:03:36Z",
+    "note": "adding three repositories per agent"
    },
    "context": {
-    "used_tokens": 0
+    "used_tokens": 0,
+    "read_at": "2026-12-10T15:16Z"
    },
    "cost_usd": null,
    "licence": {
@@ -982,7 +1128,13 @@
      "cl-8.accountant@dinis gen 3"
     ]
    },
-   "vaults": "none sealed in the CRM cell's sealed/README.md"
+   "vaults": "none sealed in the CRM cell's sealed/README.md",
+   "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Agile-Cells",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
+    "project": "SovereignWebsite/Site__Tool__CRM",
+    "in_cell_json": false
+   }
   }
  ],
  "previous": [
@@ -991,6 +1143,24 @@
    "gen": 6,
    "session": "session_015gaHdcgpWoA5qS4UHkGAHT",
    "state": "archived (get_session), handed to gen 7 in d13e11d"
+  },
+  {
+   "id": "cl-8.crm.ux@dinis",
+   "gen": 1,
+   "session": "session_015gaHdcP8dzbvnoFoNFM8EE",
+   "state": "archived 15:52 UTC; closed 302,922 tokens, 9.98 USD (sessions.json)"
+  },
+  {
+   "id": "cl-8.crm.llm-dev@dinis",
+   "gen": 1,
+   "session": "session_015gaHdaycG3HMGKV9kkMpvM",
+   "state": "archived 15:47 UTC; closed 454,936 tokens, 19.01 USD (sessions.json)"
+  },
+  {
+   "id": "cl-8.crm.llm-dev@dinis",
+   "gen": 2,
+   "session": "session_015gaHdbi9cJrnoUcsbn5Ca3",
+   "state": "archived 16:18 UTC; closed 432,352 tokens, 17.13 USD (sessions.json)"
   }
  ],
  "licence_round": {
@@ -1003,5 +1173,21 @@
   ],
   "state": "licences cannot be published yet (the issuer's push access is coming); Dinis, relayed by cl-8.maestro 15:15 UTC 10 Dec: \"tell the team to operate normally\"",
   "source": "cl-8.crm.conductor gen 7 to every child, 15:16 UTC 10 Dec"
+ },
+ "cells": {
+  "SovereignWebsite/AgileCell__Tool__CRM": {
+   "label": "Tool CRM",
+   "lead": "cl-4.crm.keeper@dinis",
+   "maintainer": "cl-4.conductor.crm@dinis",
+   "status": "forming",
+   "read": "dev 12a3d23"
+  },
+  "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026": {
+   "label": "Black Hat EU",
+   "lead": "blackhat.b@SovereignWebsite.dinis",
+   "maintainer": "conductor.c@SovereignWebsite.dinis",
+   "status": "forming",
+   "read": "dev e0ae229"
+  }
  }
 }
