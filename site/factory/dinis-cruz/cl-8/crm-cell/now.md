@@ -9,7 +9,7 @@
 - 19:05 UTC: conductor task (Dinis's three-repositories rule, Conductor 0b603e3): cell.json and the chart now show agent type, cell and project per agent, and the two cell repositories (Tool CRM, Black Hat EU). States refreshed (ux gen 2, llm-dev gen 3 recycles; keeper waiting on the go). New check: a key file naming another session is red. Members diff for both cells drafted, not pushed: it goes in only once cl-8.maestro agrees.
 - 19:07 UTC: cl-8.maestro ruled no cross-account pushes; the members diffs are in outbox/ (README there) for cl-8.maestro to relay to cl-4.maestro and b.maestro. I attach and push neither cell repository.
 - 19:11 UTC: parent is now cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m), checked: gen 7 vouched its key in Conductor e3c9199. setup.json, agent.json, role.md, restart.md and cell.json updated.
-- 19:15 UTC: licence conditions met: JML J1 (setup.json generation, session, parent, title, key, recycle, lane), Security 1 (credentials_used, names only), Accountant 1 and 2 (spent from get_session, owner, model rule, wake). Accountant 3 (revised quote) is the conductor's and Dinis's. J-hook is cl-8.infra's.
+- 19:14 UTC: licence conditions met: JML J1 (setup.json generation, session, parent, title, key, recycle, lane), Security 1 (credentials_used, names only), Accountant 1 and 2 (spent from get_session, owner, model rule, wake). Accountant 3 (revised quote) is the conductor's and Dinis's. J-hook is cl-8.infra's.
 - Next: re-read at each wake; tell the conductor what is off.
 
 ## Cost
