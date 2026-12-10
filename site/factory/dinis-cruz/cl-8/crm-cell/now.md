@@ -5,6 +5,7 @@
 - cell.json v1: 17 agents (maestro, conductor, 15 in the cell including me), read from get_session 15:13 to 15:16 UTC and from shallow clones of 14 home repositories. Rendered to index.html and health.json by tools/render.mjs.
 - First health read: designer has no key or area yet (onboarding); vault-share and email idle since 5 Dec (stale, disconnected); blackhat-eu and ios waiting; no cl-8 agent holds a Licence to Operate; context reads 0 (unknown) for nine sessions, mine included.
 - 15:19 UTC: per the conductor, cell.json now shows each agent's licence state (none yet) with its four reviewers (cl-8.jml gen 4, cl-8.abp gen 3, cl-8.security gen 6, cl-8.accountant gen 3), and which vault form each holds (names only, from sealed/README.md). Basis quote added to role.md.
+- 15:23 UTC: cl-8.jml gen 4 asked whether its per-agent `cell_map` block (Site__Agent__JML 8f2a5ac, cell-map-proposal.md) fits cell.json. Answered: use cell.json ids and cell.id, gen as a number, reports_to[0] equal to the parent, cell_json as repo plus path. Reading cell_map blocks into health.json waits on Dinis or the maestro confirming the proposal.
 - Next: re-read at each wake; tell the conductor what is off.
 
 ## Cost
