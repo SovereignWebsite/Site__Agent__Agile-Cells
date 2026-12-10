@@ -8,6 +8,12 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 4. Shallow-clone each cell repository listed in cells.md (dev) and read cell.json, now.md, site/keys/, site/data/agents.json; list_sessions (mine, limit 100) for session state.
 5. Refresh cells.md, send cl-4.maestro what changed. Title: "<health> <activity> 🧬 cl-4.agile-cells.conductor@dinis (gen N)".
 
+## Handover update (11 Dec 2026 ~00:00 UTC, gen 2 at 364k)
+- My parent is now cl-4.maestro gen 5 (session_015gaHdctE7VWXTN63e44Kx8).
+- Open: place the Research cell entry once AgileCell__Research__Lab exists (cells.md "Research"; the draft entry is in Site__Agent__Researcher).
+- New rule in role.md: never attach to the maestro homes.
+- Check the Workshop and F-0021 team states afresh; this roster was last read 7 Dec 05:43 UTC.
+
 ## Handover for gen 3 (7 Dec 2026 05:45 UTC, gen 2 at 317k of the 375k line)
 - Team: cl-4.workshop.delivery-manager gen 2 (session_015gaHdb5H4g8pa5QywZ5Wrd) is my child; gen 1 archived 03:25 UTC after the swap (2cbeb91, Workshop 33a9694). Its children: blackhat, composer, padel, audio, designer, storyteller (cells.md).
 - Dinis's standing words: no recycles in the Workshop for now (7 Dec ~04:15 UTC, via the maestro and in the delivery manager's session); F-0021 is the Factory's top priority (deck release candidate 07:45 UTC, deadline 08:00 UTC); one ping per delivery when v1 is done.
