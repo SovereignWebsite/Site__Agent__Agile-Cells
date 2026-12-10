@@ -14,7 +14,7 @@
  },
  "read": {
   "sessions": "get_session, 2026-12-10 15:13 to 15:16 UTC",
-  "repositories": "dev, shallow clones, 2026-12-10T15:17Z (Site__Agent__Maestro dd20863, Site__Agent__Conductor d199804, Site__Agent__CRM 6d4622d, Site__Agent__UX 30c5a49, Site__Agent__LLM 2735d0c, Site__Agent__Dev-iOS dd32aba, Site__Agent__Security f9872ec, Site__Agent__QA 9ea7fb2, Site__Agent__Researcher 8ef5579, Site__Agent__Ontologist 2dd84f1, Site__Agent__Librarian bb3b8ab, Site__Agent__Design 9fdb3ea, Site__Agent__Outreach 58f9cc2, Site__Agent__Agile-Cells 0796c03)",
+  "repositories": "dev, shallow clones, 2026-12-10T15:18Z (Site__Agent__Maestro 46e4708, Site__Agent__Conductor 85e8bbc, Site__Agent__CRM 6d4622d, Site__Agent__UX 30c5a49, Site__Agent__LLM 2735d0c, Site__Agent__Dev-iOS dd32aba, Site__Agent__Security 9d085e9, Site__Agent__QA 9ea7fb2, Site__Agent__Researcher d11f1c4, Site__Agent__Ontologist d3d94cf, Site__Agent__Librarian 21215cb, Site__Agent__Design 9f9ff7c, Site__Agent__Outreach c903164, Site__Agent__Agile-Cells 68f9d9c)",
   "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent",
   "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
   "sessions_at": "2026-12-10T15:16:00Z"
@@ -76,7 +76,7 @@
      "status.json",
      "vault"
     ],
-    "read_at": "dd20863"
+    "read_at": "46e4708"
    },
    "key": {
     "file": "site/keys/cl-8.maestro-gen14.json",
@@ -131,7 +131,7 @@
      "start-prompts",
      "workers.md"
     ],
-    "read_at": "d199804"
+    "read_at": "85e8bbc"
    },
    "key": {
     "file": "site/keys/cl-8.conductor.crm-7.json",
@@ -512,7 +512,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "f9872ec"
+    "read_at": "9d085e9"
    },
    "key": {
     "file": "site/keys/cl-8.crm.security.json",
@@ -604,7 +604,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "8ef5579"
+    "read_at": "d11f1c4"
    },
    "key": {
     "file": "site/keys/cl-8.crm.researcher.json",
@@ -651,7 +651,7 @@
      "role.md",
      "setup.json"
     ],
-    "read_at": "2dd84f1"
+    "read_at": "d3d94cf"
    },
    "key": {
     "file": "site/keys/cl-8.crm.ontologist.json",
@@ -692,12 +692,13 @@
     "area_present": true,
     "area_files": [
      "agent.json",
+     "catalogue",
      "now.md",
      "restart.md",
      "role.md",
      "setup.json"
     ],
-    "read_at": "bb3b8ab"
+    "read_at": "21215cb"
    },
    "key": {
     "file": "site/keys/cl-8.crm.librarian.json",
@@ -737,11 +738,14 @@
     "area": "site/factory/dinis-cruz/cl-8/crm-designer/",
     "area_present": false,
     "area_files": [],
-    "read_at": "9fdb3ea"
+    "read_at": "9f9ff7c"
    },
    "key": {
     "file": "site/keys/cl-8.crm.designer.json",
-    "present": false
+    "present": true,
+    "fingerprint": "sha256:9075aec5e16e85ac",
+    "signing_fingerprint": "sha256:036a3ad21811b545",
+    "status": "active"
    },
    "parent": "cl-8.crm.conductor@dinis",
    "model": "default",
@@ -781,7 +785,7 @@
      "sequence.md",
      "setup.json"
     ],
-    "read_at": "58f9cc2"
+    "read_at": "c903164"
    },
    "key": {
     "file": "site/keys/cl-8.crm.outreach.json",
@@ -819,9 +823,20 @@
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
     "area": "site/factory/dinis-cruz/cl-8/crm-cell/",
-    "area_present": false,
-    "area_files": [],
-    "read_at": "0796c03"
+    "area_present": true,
+    "area_files": [
+     "agent.json",
+     "cell.css",
+     "cell.json",
+     "health.json",
+     "index.html",
+     "now.md",
+     "restart.md",
+     "role.md",
+     "setup.json",
+     "tools"
+    ],
+    "read_at": "68f9d9c"
    },
    "key": {
     "file": "site/keys/cl-8.crm.cell.json",
