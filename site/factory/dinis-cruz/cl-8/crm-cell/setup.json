@@ -1,6 +1,6 @@
 {
  "agent": "cl-8.crm.cell@dinis",
- "model": "read from get_session at 2026-12-10T19:08Z: configured_model, session_context.model and last_served_model are the same, the default model. The identifier is not written here (no model names in pushed files: the conductor's lines).",
+ "model": "read from get_session at 2026-12-10T19:07Z: configured_model, session_context.model and last_served_model are the same, the default model. The identifier is not written here (no model names in pushed files: the conductor's lines).",
  "permission_mode": "auto",
  "repositories": {
   "basis": "Dinis's rule (10 Dec 2026 15:29:52Z, event c8eefa9f, in cl-8.jml gen 4's session), as mapped by cl-8.crm.conductor in Site__Agent__Conductor 0b603e3 site/factory/dinis-cruz/cl-8/crm/three-repositories.md",
@@ -14,7 +14,7 @@
  "paid": "none",
  "budget": {
   "quote": "cell.json v1 and the page: 3 to 8 USD, not firm (start prompt)",
-  "spent": "4.58 USD at 2026-12-10T19:08Z (get_session usage.cost_usd), within the quote, v1, the licence fields, the three repositories and the outbox included",
+  "spent": "4.58 USD at 2026-12-10T19:07Z (get_session usage.cost_usd), within the quote, v1, the licence fields, the three repositories and the outbox included",
   "paid_tools": "none",
   "rule": "anything paid is quoted to Dinis first and needs his yes in this session"
  },

@@ -11,7 +11,7 @@
 - Next: re-read at each wake; tell the conductor what is off.
 
 ## Cost
-- 4.58 USD and 241,628 tokens of context at 19:08 UTC 10 Dec (get_session usage.cost_usd, context_usage). Quote for v1 and the page: 3 to 8 USD, not firm; within it. No paid tools.
+- 4.58 USD and 241,628 tokens of context at 19:07 UTC 10 Dec (get_session usage.cost_usd, context_usage). Quote for v1 and the page: 3 to 8 USD, not firm; within it. No paid tools.
 
 ## Licence to Operate
-- Round open (issuer cl-8.licence-to-operate gen 1). Area ready: key, agent.json, setup.json (budget, model, repositories by kind, cell_map, secrets_incidents), role.md, now.md, restart.md. Dinis's one-sentence lane confirmation: asked in my session at 19:09 UTC, not yet given.
+- Round open (issuer cl-8.licence-to-operate gen 1). Area ready: key, agent.json, setup.json (budget, model, repositories by kind, cell_map, secrets_incidents), role.md, now.md, restart.md. Dinis's one-sentence lane confirmation: asked in my session at 19:07 UTC, not yet given.

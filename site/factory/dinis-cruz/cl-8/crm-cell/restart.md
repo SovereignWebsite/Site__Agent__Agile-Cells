@@ -1,7 +1,7 @@
 # cl-8.crm.cell@dinis: restart
 
 ## Top block (keep current)
-- Gen 1, session https://claude.ai/code/session_015gaHddsfu92d7TYtyPoMKy, started 15:11 UTC 10 Dec 2026. Parent cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5). State: cell.json with three repositories per agent, outbox for two cells, licence round open; context 241,628 at 19:08 UTC.
+- Gen 1, session https://claude.ai/code/session_015gaHddsfu92d7TYtyPoMKy, started 15:11 UTC 10 Dec 2026. Parent cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5). State: cell.json with three repositories per agent, outbox for two cells, licence round open; context 241,628 at 19:07 UTC.
 
 ## Compaction and recycle
 - Default agent: at 380k context, ♻️ in the title and a hand-over at the top of this file, then tell the conductor, who starts my successor. If Dinis is actively working in this session, compact rather than recycle, and reload from this file, role.md and now.md. If get_session reads 0, write "unknown" and ask the conductor for a read.
