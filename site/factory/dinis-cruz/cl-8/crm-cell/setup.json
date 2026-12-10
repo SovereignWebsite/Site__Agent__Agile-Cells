@@ -1,5 +1,29 @@
 {
  "agent": "cl-8.crm.cell@dinis",
+ "schema": "agent.setup/1",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddsfu92d7TYtyPoMKy",
+ "parent": {
+  "agent": "cl-8.crm.conductor@dinis",
+  "gen": 8,
+  "session": "session_015gaHdaBBFcy8Wv26Aw3X6m",
+  "since": "2026-12-10T19:10Z",
+  "basis": "gen 8's message 19:10 UTC; gen 7 vouched gen 8's key in Site__Agent__Conductor e3c9199 (signature checked); get_session shows gen 8 is a child of cl-8.maestro gen 14",
+  "previous": "gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5 (started me)"
+ },
+ "title": "<health> <activity> 🧩 cl-8.crm.cell@dinis (gen 1): <state>",
+ "key": {
+  "file": "site/keys/cl-8.crm.cell.json",
+  "commit": "0796c03",
+  "signing_fingerprint": "sha256:6a4375b54924ec5f",
+  "fingerprint": "sha256:abbf3f5ddb6e2a42"
+ },
+ "recycle": {
+  "mark": "380k context (default agent)",
+  "rule": "♻️ and hand-over at the top of restart.md at 380k, then tell the conductor; compact instead if Dinis is working in this session",
+  "context_at_last_read": "309,460 at 2026-12-10T19:14Z (get_session)"
+ },
+ "lane": "Keep cell.json for the cl-8 CRM cell, render it by code into the area's org chart and health.json, check the cell's health at each wake and tell the conductor what is off (start prompt a115d2b).",
  "model": "read from get_session at 2026-12-10T19:07Z: configured_model, session_context.model and last_served_model are the same, the default model. The identifier is not written here (no model names in pushed files: the conductor's lines).",
  "permission_mode": "auto",
  "repositories": {
@@ -24,8 +48,11 @@
  },
  "paid": "none",
  "budget": {
-  "quote": "cell.json v1 and the page: 3 to 8 USD, not firm (start prompt)",
-  "spent": "4.58 USD at 2026-12-10T19:07Z (get_session usage.cost_usd), within the quote, v1, the licence fields, the three repositories and the outbox included",
+  "owner": "Dinis Cruz",
+  "quote": "cell.json v1 and the page: 3 to 8 USD, not firm (start prompt). Over it now: a revised quote for the extra work (licence fields, three repositories, outbox, parent switch) goes from cl-8.crm.conductor to Dinis; none given yet",
+  "spent": "8.90 USD at 2026-12-10T19:14Z (get_session usage.cost_usd). Correction: the 4.58 USD I wrote at 19:07 UTC was an earlier, stale reading; cl-8.accountant read 8.27 USD at 19:08 UTC",
+  "model_rule": "the default model, read from get_session, never typed by hand; no change of model without Dinis's word",
+  "wake": "only on a message from the conductor or Dinis; no scheduled wakes; no new work beyond licence fixes until Dinis gives a budget (conductor gen 8, 19:13 UTC)",
   "paid_tools": "none",
   "rule": "anything paid is quoted to Dinis first and needs his yes in this session"
  },
@@ -65,12 +92,22 @@
   "count": 0,
   "notes": "None. No vault sealed to me; my private key stays outside the repository (mode 600) and was never printed."
  },
- "parent": {
-  "agent": "cl-8.crm.conductor@dinis",
-  "gen": 8,
-  "session": "session_015gaHdaBBFcy8Wv26Aw3X6m",
-  "since": "2026-12-10T19:10Z",
-  "basis": "gen 8's message 19:10 UTC; gen 7 vouched gen 8's key in Site__Agent__Conductor e3c9199 (signature checked); get_session shows gen 8 is a child of cl-8.maestro gen 14",
-  "previous": "gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5 (started me)"
+ "credentials_used": {
+  "used": [
+   "the session's GitHub access (git push to Site__Agent__Agile-Cells dev, through the environment's git proxy)",
+   "my own signing key (outside the repository, mode 600, never printed)"
+  ],
+  "present_not_used": [
+   "AWS_ACCESS_KEY_ID",
+   "AWS_SECRET_ACCESS_KEY",
+   "CLOUDSDK_AUTH_ACCESS_TOKEN",
+   "GH_TOKEN",
+   "GITHUB_TOKEN",
+   "OPEN_ROUTER_KEY",
+   "SG_SEND_ACCESS_TOKEN",
+   "SOUND_CLOUD_CLIENT_ID",
+   "SOUND_CLOUD_CLIENT_SECRET"
+  ],
+  "note": "names only, read 2026-12-10T19:14Z from the environment's variable names; values never read. Present is not permission (R16)."
  }
 }
