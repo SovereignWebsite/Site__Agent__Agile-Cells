@@ -38,7 +38,7 @@ for (const a of cell.agents) {
   else if (a.recycle_mark && used >= rules.near_mark * a.recycle_mark) flag(a, 'warn', `context ${k(used)} is near its ${k(a.recycle_mark)} recycle mark`);
   if (s.connection === 'disconnected') flag(a, 'info', 'session disconnected (its container is reclaimed; it wakes on a message)');
 }
-const unlicensed = cell.agents.filter((a) => !a.licence || a.licence.state === 'none found');
+const unlicensed = cell.agents.filter((a) => !a.licence || /^none/.test(a.licence.state || ''));
 if (unlicensed.length) findings.push({ agent: cell.cell.id, severity: 'warn', what: `${unlicensed.length} of ${cell.agents.length} agents hold no Licence to Operate (${cell.read.licences || 'licences not read'})` });
 const order = { bad: 0, warn: 1, info: 2 };
 findings.sort((x, y) => order[x.severity] - order[y.severity]);
@@ -87,7 +87,7 @@ const row = (a) => `<tr><td>${esc(a.emoji || '')} ${a.home?.area_present ? `<a h
   + `<td>${a.key?.present ? `<code>${esc(a.key.signing_fingerprint || 'present')}</code>` : 'missing'}</td>`
   + `<td>${esc(a.model)}</td><td>${esc([a.state?.title_health, a.state?.bucket, a.state?.connection].filter(Boolean).join(' '))}<br><small>${esc((a.state?.updated_at || '').slice(0, 16).replace('T', ' '))} UTC</small></td>`
   + `<td>${k(a.context?.used_tokens || null)}${a.recycle_mark ? ` / ${k(a.recycle_mark)}` : ''}</td><td>${a.cost_usd == null ? 'unknown' : `${a.cost_usd.toFixed(2)} USD`}</td>`
-  + `<td>${esc(a.licence?.state || 'unknown')}</td><td><span class="pill ${level[a.id]}">${level[a.id]}</span></td></tr>`;
+  + `<td>${esc(a.vaults || 'unknown')}</td><td>${esc(a.licence?.state || 'unknown')}</td><td><span class="pill ${level[a.id]}">${level[a.id]}</span></td></tr>`;
 const issue = (f) => `<li class="${f.severity}"><span class="pill ${f.severity}">${f.severity}</span> <strong>${esc(short(f.agent))}</strong>: ${esc(f.what)}</li>`;
 
 const title = `${cell.cell.name}: org chart and health`;
@@ -130,12 +130,13 @@ const html = `<!doctype html>
 <h2>Org chart</h2>
 <p>From the maestro down: each box is an agent, linked to its area when the area exists. The dot is its health: green fine, amber something to look at, red something wrong.</p>
 <div class="scroll">${svg}</div>
+${cell.licence_round ? `<h2>Licence to Operate</h2><p>Issuer: ${esc(cell.licence_round.issuer)}. Reviewers for every agent here: ${cell.licence_round.reviewers.map(esc).join(', ')}. State: ${esc(cell.licence_round.state)}.</p>` : ''}
 <h2>What is off</h2>
 <ul class="issues">${findings.map(issue).join('')}</ul>
 <h2>Every agent</h2>
 <div class="scroll"><table>
 <caption>Agents of the ${esc(cell.cell.name)}, maestro first</caption>
-<thead><tr><th scope="col">Agent</th><th scope="col">Gen</th><th scope="col">Role</th><th scope="col">Session</th><th scope="col">Parent</th><th scope="col">Home</th><th scope="col">Signing key</th><th scope="col">Model</th><th scope="col">State</th><th scope="col">Context</th><th scope="col">Cost</th><th scope="col">Licence</th><th scope="col">Health</th></tr></thead>
+<thead><tr><th scope="col">Agent</th><th scope="col">Gen</th><th scope="col">Role</th><th scope="col">Session</th><th scope="col">Parent</th><th scope="col">Home</th><th scope="col">Signing key</th><th scope="col">Model</th><th scope="col">State</th><th scope="col">Context</th><th scope="col">Cost</th><th scope="col">Vaults</th><th scope="col">Licence</th><th scope="col">Health</th></tr></thead>
 <tbody>${[top, mid, ...kids].filter(Boolean).map(row).join('')}</tbody>
 </table></div>
 ${(cell.previous || []).length ? `<h2>Earlier generations</h2><ul>${cell.previous.map((p) => `<li>${esc(short(p.id))} gen ${p.gen} (<code>${esc(p.session)}</code>): ${esc(p.state)}</li>`).join('')}</ul>` : ''}

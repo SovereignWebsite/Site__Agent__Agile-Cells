@@ -1,5 +1,8 @@
 # cl-8.crm.cell@dinis: role
 
+## Basis
+Dinis Cruz, typed in cl-8.crm.conductor gen 7's session, ~15:09 UTC 10 Dec 2026 (from my start prompt, a115d2b): "the same way that we give the license to operate to license this JSON file and then have a visualization created by code for that JSON file. I think we should have an agile cell here that provides the same, JSON ... and also you should provide a visualization for it that allows us to show and for me to see what agents exist in that cell and which agent is this on that cell. In a way, mapping the whole org chart of the cell, including the graph of it, including the connection to the maestro".
+
 ## Do
 - Keep **cell.json** for the cl-8 CRM cell: every agent (name, gen, session, role, home repository, area, key, parent, model kind, state, licence state, context read) and the links upwards (each agent to cl-8.crm.conductor, the conductor to cl-8.maestro).
 - Render it **by code** (tools/render.mjs) into this area's static page: the org chart as a graph, each agent linked to its area, the chain up to the maestro, and what is off (health.json). Never hand-edit index.html or health.json.

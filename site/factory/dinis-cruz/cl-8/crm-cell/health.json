@@ -3,9 +3,10 @@
  "read": {
   "sessions": "get_session, 2026-12-10 15:13 to 15:16 UTC",
   "repositories": "dev, shallow clones, 2026-12-10T15:18Z (Site__Agent__Maestro 46e4708, Site__Agent__Conductor 85e8bbc, Site__Agent__CRM 6d4622d, Site__Agent__UX 30c5a49, Site__Agent__LLM 2735d0c, Site__Agent__Dev-iOS dd32aba, Site__Agent__Security 9d085e9, Site__Agent__QA 9ea7fb2, Site__Agent__Researcher d11f1c4, Site__Agent__Ontologist d3d94cf, Site__Agent__Librarian 21215cb, Site__Agent__Design 9f9ff7c, Site__Agent__Outreach c903164, Site__Agent__Agile-Cells 68f9d9c)",
-  "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent",
+  "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent; issuer cannot publish yet",
   "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
-  "sessions_at": "2026-12-10T15:16:00Z"
+  "sessions_at": "2026-12-10T15:16:00Z",
+  "vaults": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/sealed/README.md (names and forms only, no keys)"
  },
  "rules": {
   "stale_hours": 48,
@@ -45,7 +46,7 @@
   {
    "agent": "cl-8.crm",
    "severity": "warn",
-   "what": "17 of 17 agents hold no Licence to Operate (SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent)"
+   "what": "17 of 17 agents hold no Licence to Operate (SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent; issuer cannot publish yet)"
   },
   {
    "agent": "cl-8.crm.conductor@dinis",

@@ -15,9 +15,10 @@
  "read": {
   "sessions": "get_session, 2026-12-10 15:13 to 15:16 UTC",
   "repositories": "dev, shallow clones, 2026-12-10T15:18Z (Site__Agent__Maestro 46e4708, Site__Agent__Conductor 85e8bbc, Site__Agent__CRM 6d4622d, Site__Agent__UX 30c5a49, Site__Agent__LLM 2735d0c, Site__Agent__Dev-iOS dd32aba, Site__Agent__Security 9d085e9, Site__Agent__QA 9ea7fb2, Site__Agent__Researcher d11f1c4, Site__Agent__Ontologist d3d94cf, Site__Agent__Librarian 21215cb, Site__Agent__Design 9f9ff7c, Site__Agent__Outreach c903164, Site__Agent__Agile-Cells 68f9d9c)",
-  "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent",
+  "licences": "SovereignWebsite/Site__Licences-To-Operate dev: no licence.json for any cl-8 agent; issuer cannot publish yet",
   "roster": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/crm/sessions.json (400172c)",
-  "sessions_at": "2026-12-10T15:16:00Z"
+  "sessions_at": "2026-12-10T15:16:00Z",
+  "vaults": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/sealed/README.md (names and forms only, no keys)"
  },
  "health_rules": {
   "stale_hours": 48,
@@ -101,8 +102,15 @@
    },
    "cost_usd": 15.34,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   },
   {
    "id": "cl-8.crm.conductor@dinis",
@@ -156,8 +164,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "lw6wfak9, iyrukqrv (sealed to it by cl-8.maestro gen 14)"
   },
   {
    "id": "cl-8.crm.keeper@dinis",
@@ -209,8 +224,15 @@
    },
    "cost_usd": 2.69,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   },
   {
    "id": "cl-8.crm.vault-share@dinis",
@@ -259,8 +281,15 @@
    },
    "cost_usd": 2.21,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   },
   {
    "id": "cl-8.crm.email@dinis",
@@ -308,8 +337,15 @@
    },
    "cost_usd": 4.28,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   },
   {
    "id": "cl-8.crm.blackhat-eu@dinis",
@@ -354,8 +390,15 @@
    },
    "cost_usd": 1.28,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "lw6wfak9 full, iyrukqrv full (sealed 15:13 UTC)"
   },
   {
    "id": "cl-8.crm.ux@dinis",
@@ -401,8 +444,15 @@
    },
    "cost_usd": 3.19,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   },
   {
    "id": "cl-8.crm.llm-dev@dinis",
@@ -443,8 +493,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
   },
   {
    "id": "cl-8.crm.ios@dinis",
@@ -489,8 +546,15 @@
    },
    "cost_usd": 2.24,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   },
   {
    "id": "cl-8.crm.security@dinis",
@@ -537,8 +601,15 @@
    },
    "cost_usd": 3.27,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   },
   {
    "id": "cl-8.crm.qa@dinis",
@@ -583,8 +654,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   },
   {
    "id": "cl-8.crm.researcher@dinis",
@@ -629,8 +707,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
   },
   {
    "id": "cl-8.crm.ontologist@dinis",
@@ -676,8 +761,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
   },
   {
    "id": "cl-8.crm.librarian@dinis",
@@ -723,8 +815,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
   },
   {
    "id": "cl-8.crm.designer@dinis",
@@ -763,8 +862,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "lw6wfak9 read only (sealed 15:18 UTC)"
   },
   {
    "id": "cl-8.crm.outreach@dinis",
@@ -810,8 +916,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "lw6wfak9 read only (sealed 15:14 UTC)"
   },
   {
    "id": "cl-8.crm.cell@dinis",
@@ -861,8 +974,15 @@
    },
    "cost_usd": null,
    "licence": {
-    "state": "none found"
-   }
+    "state": "none yet",
+    "reviewers": [
+     "cl-8.jml@dinis gen 4",
+     "cl-8.abp@dinis gen 3",
+     "cl-8.security@dinis gen 6",
+     "cl-8.accountant@dinis gen 3"
+    ]
+   },
+   "vaults": "none sealed in the CRM cell's sealed/README.md"
   }
  ],
  "previous": [
@@ -872,5 +992,16 @@
    "session": "session_015gaHdcgpWoA5qS4UHkGAHT",
    "state": "archived (get_session), handed to gen 7 in d13e11d"
   }
- ]
+ ],
+ "licence_round": {
+  "issuer": "cl-8.licence-to-operate@dinis gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
+  "reviewers": [
+   "cl-8.jml@dinis gen 4",
+   "cl-8.abp@dinis gen 3",
+   "cl-8.security@dinis gen 6",
+   "cl-8.accountant@dinis gen 3"
+  ],
+  "state": "licences cannot be published yet (the issuer's push access is coming); Dinis, relayed by cl-8.maestro 15:15 UTC 10 Dec: \"tell the team to operate normally\"",
+  "source": "cl-8.crm.conductor gen 7 to every child, 15:16 UTC 10 Dec"
+ }
 }
