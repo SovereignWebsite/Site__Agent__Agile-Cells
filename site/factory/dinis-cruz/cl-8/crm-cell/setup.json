@@ -1,7 +1,35 @@
 {
  "agent": "cl-8.crm.cell@dinis",
- "repositories": {"home": "SovereignWebsite/Site__Agent__Agile-Cells (dev, session source, push)", "read_only": ["SovereignWebsite/Site__Agent__Conductor", "SovereignWebsite/Site__Agent__Maestro", "SovereignWebsite/Site__Licences-To-Operate", "the cell agents' home repositories"]},
+ "model": "read from get_session at 2026-12-10T19:08Z: configured_model, session_context.model and last_served_model are the same, the default model. The identifier is not written here (no model names in pushed files: the conductor's lines).",
+ "permission_mode": "auto",
+ "repositories": {
+  "basis": "Dinis's rule (10 Dec 2026 15:29:52Z, event c8eefa9f, in cl-8.jml gen 4's session), as mapped by cl-8.crm.conductor in Site__Agent__Conductor 0b603e3 site/factory/dinis-cruz/cl-8/crm/three-repositories.md",
+  "agent_type": "SovereignWebsite/Site__Agent__Agile-Cells (home; session source, push to dev, this area only)",
+  "cell": "SovereignWebsite/AgileCell__Tool__CRM (read by clone; not attached, nothing written; members draft in outbox/ for cl-8.maestro to relay)",
+  "project": "SovereignWebsite/Site__Tool__CRM (not read yet: my work is the cell's record, not the product)",
+  "also_read": ["Site__Agent__Conductor (cl-8/crm/: sessions.json, start-prompts/, sealed/README.md, three-repositories.md)", "Site__Agent__Maestro (cl-8/)", "each agent's home repository (keys and areas)", "Site__Licences-To-Operate (licences)", "AgileCell__Event__BlackHat-EU-2026 (cell.json, read)"]
+ },
  "vaults": "none (people data never comes here)",
- "tools": {"signing": "tools/setup-signing.sh (repository root)", "collect": "node tools/collect.mjs cell.json <clones-dir>", "render": "node tools/render.mjs cell.json /factory/dinis-cruz/cl-8/crm-cell/", "check": "bash tools/check.sh (repository root) before every push"},
- "paid_tools": "none"
+ "tools": {"signing": "tools/setup-signing.sh (repository root): sgit-ai 0.27.0, openssh-client", "collect": "node tools/collect.mjs cell.json <clones-dir>", "render": "node tools/render.mjs cell.json /factory/dinis-cruz/cl-8/crm-cell/", "check": "bash tools/check.sh (repository root) before every push"},
+ "paid": "none",
+ "budget": {
+  "quote": "cell.json v1 and the page: 3 to 8 USD, not firm (start prompt)",
+  "spent": "4.58 USD at 2026-12-10T19:08Z (get_session usage.cost_usd), within the quote, v1, the licence fields, the three repositories and the outbox included",
+  "paid_tools": "none",
+  "rule": "anything paid is quoted to Dinis first and needs his yes in this session"
+ },
+ "cell_map": {
+  "schema": "agent.cell-map/0.2 (draft, Site__Agent__JML cell-map-proposal.md; not yet confirmed by Dinis)",
+  "cell": "cl-8.crm",
+  "cell_repository": "SovereignWebsite/AgileCell__Tool__CRM",
+  "me": {"id": "cl-8.crm.cell@dinis", "gen": 1},
+  "reports_to": [{"id": "cl-8.crm.conductor@dinis", "gen": 7}, {"id": "cl-8.maestro@dinis", "gen": 14}, {"id": "Dinis Cruz"}],
+  "works_with": ["cl-8.jml (cell_map check)", "cl-8.licence-to-operate (licence states)", "every agent of the cell (read only)"],
+  "cell_json": {"repo": "SovereignWebsite/Site__Agent__Agile-Cells", "path": "site/factory/dinis-cruz/cl-8/crm-cell/cell.json"},
+  "updated": "2026-12-10"
+ },
+ "secrets_incidents": {
+  "count": 0,
+  "notes": "None. No vault sealed to me; my private key stays outside the repository (mode 600) and was never printed."
+ }
 }
