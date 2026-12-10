@@ -1,0 +1,19 @@
+diff --git a/cell.json b/cell.json
+index bc4ba52..13414e1 100644
+--- a/cell.json
++++ b/cell.json
+@@ -7,7 +7,13 @@
+   "description": "The cell for Dinis Cruz's talk at Black Hat Europe 2026 (London, 7 to 10 December 2026): a map of the event's sessions, speakers, topics and rooms from Black Hat's public pages, each fact with its source and date read.",
+   "lead": "blackhat.b@SovereignWebsite.dinis",
+   "maintainer": "conductor.c@SovereignWebsite.dinis",
+-  "members": [],
++  "members": [
++    "cl-8.crm.blackhat-eu@dinis",
++    "cl-8.crm.researcher@dinis",
++    "cl-8.crm.librarian@dinis",
++    "cl-8.crm.designer@dinis",
++    "cl-8.crm.outreach@dinis"
++  ],
+   "status": "forming",
+   "started": "",
+   "ends": "",
