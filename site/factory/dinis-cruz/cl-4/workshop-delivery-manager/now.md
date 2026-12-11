@@ -81,3 +81,4 @@ Gen 2, session https://claude.ai/code/session_015gaHdb5H4g8pa5QywZ5Wrd (from 7 D
 - 2026-12-11 01:35Z: STE rebuttal v2 (full a6fea37a..., reel e3a1355e...) rebuilt from Workshop c761ae2 byte-identical and stored in vault 8h50qoci at ste-rebuttal/v2/. Dinis said in the storyteller's session (01:07Z, 01:20Z; checked in its record) that the renders go to the sales vault and its key may be published. Holding the read key until the conductor has his answer on which vault that is.
 - 2026-12-11 06:59Z: F-0024 wake, no change; still waiting on Dinis (go-live, RC4 song, deck, F-0004 video, quotes; sales vault for the STE reel).
 - 2026-12-11 12:59Z: F-0024 wake, no change; still waiting on Dinis.
+- 2026-12-11 18:59Z: F-0024 wake, no change; still waiting on Dinis.
