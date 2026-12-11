@@ -77,3 +77,4 @@ Gen 2, session https://claude.ai/code/session_015gaHdb5H4g8pa5QywZ5Wrd (from 7 D
 - 2026-12-10 12:59Z: F-0024 wake, no change; still waiting on Dinis.
 - 2026-12-10 18:59Z: F-0024 wake, no change; still waiting on Dinis.
 - 2026-12-10 23:50Z: maestro relayed Dinis's rule (no agent attaches to the maestro homes); added to role.md, briefed my six Workshop seats.
+- 2026-12-11 00:59Z: F-0024 wake. Workshop https://workshop.studio.cells.sovereignweb.site/ now answers 200 with a valid certificate (infra re-requested it). STE rebuttal reel (F-0033) rebuilt from Workshop 1a1e352 byte-identical to factory-viz's (sha256 1d1d72b6...b653) and stored in new vault 8h50qoci at ste-rebuttal/v1/; private, frozen for Dinis's yes. Still waiting on Dinis for go-live, RC4 song, deck choice, F-0004 video and quotes.
