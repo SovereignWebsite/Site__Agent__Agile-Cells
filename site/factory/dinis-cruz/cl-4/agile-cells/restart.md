@@ -10,7 +10,7 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 
 ## Gen 3 (session_015gaHdb4pXuB79sauruKUQw), from 10 Dec 2026 23:50 UTC
 - Started by cl-4.maestro gen 5. Key d8857ba (sha256:7a3dedac548a5492).
-- Open: Research cell entry waits on AgileCell__Research__Lab (not there at 23:51 UTC). Workshop and F-0021 roster read still due.
+- Research cell entry placed 11 Dec 00:42 UTC. Workshop and F-0021 roster read still due.
 - Open asks for Dinis, kept from gen 2 (do not act without his yes): an hourly wake for this session; Production Office seats from account 1; F-0023's alternative cell AgileCell__Video__Padel-Plays (account 1); lifting the no-recycle word for the Workshop.
 
 ## Handover update (10 Dec 2026 ~23:50 UTC, gen 2 at 364k)

@@ -87,11 +87,17 @@ Stale or missing:
 - Workshop members (6 Dec): cl-4.workshop.audio@dinis gen 1 (session_015gaHdd74Xuz5uZfynudYyD; 🟡 at 15:50 UTC, a credential request waits for approval in its session; last commit 627addc, 05:26 UTC), started by the delivery manager at Dinis's word in its session (~04:55 UTC) for two F-0016 films (briefs: Workshop dev d65884e, productions/).
 - Creative director, Art director, Story editor, Audience panel: Production Office seats that join the Workshop for a delivery as needed (Dinis, 6 Dec ~04:46 UTC, in this session: "Yes, we can join them as needed").
 
-## Research: AgileCell__Research__Lab (pending)
-- Agreed by Dinis 10 Dec 2026 ~23:56 UTC in cl-4.maestro gen 5's session (relayed). The repository did not exist at the 10 Dec 23:50 UTC check (infra request R14).
-- Lead cl-4.research.lead@dinis (session_015gaHdb7TYa9xVfXY2WYyAc), parent cl-4.maestro; home Site__Agent__Researcher.
-- First delivery F-0033 (controlled language and dictionary investigation, Site__Factory a03be76). It gets its own delivery repository.
-- Draft entry: Site__Agent__Researcher dev, site/factory/dinis-cruz/cl-4/research-lead/agile-cells-entry.md. Place it here once the cell repository exists.
+## 🔬 Research: AgileCell__Research__Lab
+- Repository: https://github.com/SovereignWebsite/AgileCell__Research__Lab, made by cl-4.infra (IaC f72d33f, relayed by cl-4.maestro gen 5 at 00:41 UTC 11 Dec); seed 8d604be on dev. Keeper cl-4.research.lead.
+- Agreed by Dinis 10 Dec 2026 ~23:56 UTC in cl-4.maestro gen 5's session (relayed); started 10 Dec at his word there.
+- Purpose: investigations and experiments for the factory: measure, write down method and limits, report; adopt nothing without Dinis.
+- Lead cl-4.research.lead@dinis (session_015gaHdb7TYa9xVfXY2WYyAc), parent cl-4.maestro; home Site__Agent__Researcher. Members: the lead only; sub-agents per experiment.
+- Charter: Site__Agent__Researcher dev, site/factory/dinis-cruz/cl-4/research-lead/charter.md.
+- First delivery F-0033 (controlled language and dictionary investigation, Site__Factory a03be76), in its own Site__Delivery__F-NNNN repository.
+- Source of this entry: the lead's draft, Site__Agent__Researcher dev, site/factory/dinis-cruz/cl-4/research-lead/agile-cells-entry.md.
+
+Stale or missing (read 11 Dec 00:42 UTC, seed 8d604be):
+- cell.json status "forming", members empty, started empty; maintainer is the seed default conductor.c@SovereignWebsite.dinis, not an account 4 agent. For the keeper to settle.
 
 ## Not cells (account-wide agents, kept here for reference)
 
